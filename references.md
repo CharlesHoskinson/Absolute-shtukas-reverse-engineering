@@ -533,3 +533,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## The q-Witt trace dual (IR56)
 
 - [IR56](research/independent/58-qwitt-trace.md) uses the references for IR55 and the classical discriminant–different formula in Serre, *Local Fields*, III §6. The ordinary integral Witt addition polynomials are used on ghosts as in [WD1](manuscript/29-higher-layers-and-defects.md), and the cyclotomic product index is [C3c](manuscript/01-cyclotomic.md) with all thicknesses one. The two periodic defect groups are those of [QL3](manuscript/54-qwitt-refinement-and-limit.md).
+
+## Wild Frobenius recurrence (IR57)
+
+- [IR57](research/independent/59-wild-smith.md) uses the finite q-Witt inputs of IR55 and the classical ordinary $p$-typical Witt identities, including the integral addition polynomials used at [WD1](manuscript/29-higher-layers-and-defects.md). The auxiliary ordinary Witt calculation, reversal of ghosts, uniform finite precision and period argument are given in §§2–5. [CP-IR57](checkpoints/CP-IR57-wild-smith.md) records independent matrix checks.
