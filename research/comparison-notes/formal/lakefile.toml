@@ -1,0 +1,249 @@
+name = "Shtuka"
+version = "0.1.0"
+defaultTargets = ["AlgebraicBudget", "BoundaryDigit", "CMBridge", "CMExtra", "CMSeparation", "CartierJet", "CartierPacking", "ChargeMoment", "CoefficientFold", "Contact", "CoverTrace", "CriticalBoundary", "CriticalRoot", "CurveContact", "CuspBudget", "Decoder", "DepthBudget", "DescentGain", "DyadicDegree", "DyadicFrobenius", "ExtensionBudget", "ExteriorCone", "FiberCount", "FlatObstruction", "FourValues", "FrobeniusImage", "FullGrid", "GaussianGap", "GridCount", "GridMinimum", "IntervalRigidity", "JointHit", "JointPair", "JointTrace", "MarkedMoment", "MaskBox", "MinimalLayer", "MomentBasis", "NormalDerivative", "NormalOrder", "OddCompensation", "OrderDigit", "OrdinaryBarrier", "PacketOverlap", "PairedTrace", "PlaneSign", "PowerSamples", "PowerSaving", "ProgressionBudget", "ProjectionIndex", "PureDepth", "QuadraticCost", "RadicalCost", "RawCorrection", "ReciprocalCount", "RecomputedCharge", "RootBudget", "RootDepth", "SecondShadow", "SelectivePacking", "ShadowOrder", "SignedTrace", "SpacingBarrier", "SparseSigns", "StrictBoundary", "ThreeDepth", "ToricTest", "TowerBarrier", "TowerPrice", "TraceBlock", "TraceDepth", "TraceExtension", "TraceSeparation", "TraceTransfer", "TraceVisibility", "TraceWindow", "TwoBlock", "UnitThreshold", "VerticalPeriod", "Examples"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "AlgebraicBudget"
+
+[[lean_lib]]
+name = "BoundaryDigit"
+
+[[lean_lib]]
+name = "CMBridge"
+
+[[lean_lib]]
+name = "CMExtra"
+
+[[lean_lib]]
+name = "CMSeparation"
+
+[[lean_lib]]
+name = "CartierJet"
+
+[[lean_lib]]
+name = "CartierPacking"
+
+[[lean_lib]]
+name = "ChargeMoment"
+
+[[lean_lib]]
+name = "CoefficientFold"
+
+[[lean_lib]]
+name = "Contact"
+
+[[lean_lib]]
+name = "CoverTrace"
+
+[[lean_lib]]
+name = "CriticalBoundary"
+
+[[lean_lib]]
+name = "CriticalRoot"
+
+[[lean_lib]]
+name = "CurveContact"
+
+[[lean_lib]]
+name = "CuspBudget"
+
+[[lean_lib]]
+name = "Decoder"
+
+[[lean_lib]]
+name = "DepthBudget"
+
+[[lean_lib]]
+name = "DescentGain"
+
+[[lean_lib]]
+name = "DyadicDegree"
+
+[[lean_lib]]
+name = "DyadicFrobenius"
+
+[[lean_lib]]
+name = "ExtensionBudget"
+
+[[lean_lib]]
+name = "ExteriorCone"
+
+[[lean_lib]]
+name = "FiberCount"
+
+[[lean_lib]]
+name = "FlatObstruction"
+
+[[lean_lib]]
+name = "FourValues"
+
+[[lean_lib]]
+name = "FrobeniusImage"
+
+[[lean_lib]]
+name = "FullGrid"
+
+[[lean_lib]]
+name = "GaussianGap"
+
+[[lean_lib]]
+name = "GridCount"
+
+[[lean_lib]]
+name = "GridMinimum"
+
+[[lean_lib]]
+name = "IntervalRigidity"
+
+[[lean_lib]]
+name = "JointHit"
+
+[[lean_lib]]
+name = "JointPair"
+
+[[lean_lib]]
+name = "JointTrace"
+
+[[lean_lib]]
+name = "MarkedMoment"
+
+[[lean_lib]]
+name = "MaskBox"
+
+[[lean_lib]]
+name = "MinimalLayer"
+
+[[lean_lib]]
+name = "MomentBasis"
+
+[[lean_lib]]
+name = "NormalDerivative"
+
+[[lean_lib]]
+name = "NormalOrder"
+
+[[lean_lib]]
+name = "OddCompensation"
+
+[[lean_lib]]
+name = "OrderDigit"
+
+[[lean_lib]]
+name = "OrdinaryBarrier"
+
+[[lean_lib]]
+name = "PacketOverlap"
+
+[[lean_lib]]
+name = "PairedTrace"
+
+[[lean_lib]]
+name = "PlaneSign"
+
+[[lean_lib]]
+name = "PowerSamples"
+
+[[lean_lib]]
+name = "PowerSaving"
+
+[[lean_lib]]
+name = "ProgressionBudget"
+
+[[lean_lib]]
+name = "ProjectionIndex"
+
+[[lean_lib]]
+name = "PureDepth"
+
+[[lean_lib]]
+name = "QuadraticCost"
+
+[[lean_lib]]
+name = "RadicalCost"
+
+[[lean_lib]]
+name = "RawCorrection"
+
+[[lean_lib]]
+name = "ReciprocalCount"
+
+[[lean_lib]]
+name = "RecomputedCharge"
+
+[[lean_lib]]
+name = "RootBudget"
+
+[[lean_lib]]
+name = "RootDepth"
+
+[[lean_lib]]
+name = "SecondShadow"
+
+[[lean_lib]]
+name = "SelectivePacking"
+
+[[lean_lib]]
+name = "ShadowOrder"
+
+[[lean_lib]]
+name = "SignedTrace"
+
+[[lean_lib]]
+name = "SpacingBarrier"
+
+[[lean_lib]]
+name = "SparseSigns"
+
+[[lean_lib]]
+name = "StrictBoundary"
+
+[[lean_lib]]
+name = "ThreeDepth"
+
+[[lean_lib]]
+name = "ToricTest"
+
+[[lean_lib]]
+name = "TowerBarrier"
+
+[[lean_lib]]
+name = "TowerPrice"
+
+[[lean_lib]]
+name = "TraceBlock"
+
+[[lean_lib]]
+name = "TraceDepth"
+
+[[lean_lib]]
+name = "TraceExtension"
+
+[[lean_lib]]
+name = "TraceSeparation"
+
+[[lean_lib]]
+name = "TraceTransfer"
+
+[[lean_lib]]
+name = "TraceVisibility"
+
+[[lean_lib]]
+name = "TraceWindow"
+
+[[lean_lib]]
+name = "TwoBlock"
+
+[[lean_lib]]
+name = "UnitThreshold"
+
+[[lean_lib]]
+name = "VerticalPeriod"
+
+[[lean_lib]]
+name = "Examples"
+globs = ["Examples.+"]
