@@ -579,3 +579,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Mean heights and exterior powers (IR67)
 
 - [IR67](research/independent/69-mean-height.md) uses weighted Minkowski and the propagation estimates of IR53, IR58, IR60 and IR61. Its new ingredients are the fractional-ideal packing and simultaneous clearing, and the optimization formula (12). The latter uses Dirichlet's unit theorem and finiteness of the ideal class group. The coefficient-norm and root estimates use Jensen's formula, Parseval and Rouché's theorem.
+
+## Logarithmic conormals and primitive contact (IR68)
+
+- [The conormal proof](research/independent/70-qwitt-conormal.md) uses HQ1, QL1 and IR47, IR55–56. Its local trace calculation uses the nondegenerate finite-field trace, the ordinary Witt carry and subtraction polynomials and elementary cyclotomic multiplicities. [Graph intersections](research/independent/70a-qwitt-graphs.md) use CF3, IR65 and the classical lower numbering of ramification groups, as in Serre, *Local Fields*, chapters IV and VI. [The primitive boundary](research/independent/70b-qwitt-boundary.md) works on the same good model traits as IR47 and IR58. All finite multiplicative graph and subdivision calculations are given there.
