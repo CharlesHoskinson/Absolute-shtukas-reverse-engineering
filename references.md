@@ -519,3 +519,8 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 
 - [Pinned December sources](checkpoints/CP-IR51-december-audit.md). IR53 uses the polynomial witnesses and canonical twist of [V] Appendix B and §13, the jet separation of §12 and Appendix C, [V] §5 for the four-point comparison, and the inputs from [W] and [ACH] enumerated in [CP-IR53](checkpoints/CP-IR53-uniform-obstruction.md). All conclusions using those preprints are conditional.
 - The elementary geometry of numbers step is Minkowski's convex body theorem on products of intervals and disks, together with [IR52 §2](research/independent/54-field-interpolation.md). The simulation interval uses the prime number theorem. The splitting condition on good primes for the canonical twist uses Chebotarev for a finite extension at a time.
+
+## Polynomial masks and relative degree (IR54)
+
+- [IR54](research/independent/56-polynomial-masks.md) uses [IR53](research/independent/55-uniform-obstruction.md) and its cited inputs, the polarization and packet constructions of [W] §§5–7 and the congruent transport of [V] §4 at the [IR51 source pins](checkpoints/CP-IR51-december-audit.md). The rectangular degree, word and boundary estimates and the field presentation are proved in IR54 §§4–9.
+- The examples use the cyclotomic discriminant formula, Eisenstein's criterion over local fields, the different lower bound and its transitivity. For cyclotomic fields the bound also follows by differentiating $X^m-1$ at a primitive root and using that the different divides the derivative ideal in the maximal order.
