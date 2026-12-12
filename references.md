@@ -537,3 +537,8 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Wild Frobenius recurrence (IR57)
 
 - [IR57](research/independent/59-wild-smith.md) uses the finite q-Witt inputs of IR55 and the classical ordinary $p$-typical Witt identities, including the integral addition polynomials used at [WD1](manuscript/29-higher-layers-and-defects.md). The auxiliary ordinary Witt calculation, reversal of ghosts, uniform finite precision and period argument are given in §§2–5. [CP-IR57](checkpoints/CP-IR57-wild-smith.md) records independent matrix checks.
+
+## Residue modifications and simultaneous tensor bounds (IR58)
+
+- [IR58](research/independent/60-residue-tensors.md) uses the references for IR49–50 on toroidalization and algebraic integrability, characteristic-zero log resolution and principalization, the Weil height machine and Minkowski's second theorem. The additional bound by filtrations in §5 uses the tensor reference at IR51. The primary argument there uses a simultaneous basis over the actual number field.
+- For the conditional applications see the [IR54 hypotheses](checkpoints/CP-IR54-polynomial-masks.md). The marked trait and trace dual use the local inputs of IR47 and IR55–56.
