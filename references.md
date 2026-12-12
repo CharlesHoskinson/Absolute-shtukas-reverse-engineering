@@ -542,3 +542,8 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 
 - [IR58](research/independent/60-residue-tensors.md) uses the references for IR49–50 on toroidalization and algebraic integrability, characteristic-zero log resolution and principalization, the Weil height machine and Minkowski's second theorem. The additional bound by filtrations in §5 uses the tensor reference at IR51. The primary argument there uses a simultaneous basis over the actual number field.
 - For the conditional applications see the [IR54 hypotheses](checkpoints/CP-IR54-polynomial-masks.md). The marked trait and trace dual use the local inputs of IR47 and IR55–56.
+
+## Effective consequences and statement comparison (IR59)
+
+- [The 41-statement map](checkpoints/CP-IR59/statement-map.md) uses the source list of [IR51](checkpoints/CP-IR51-december-audit.md), the December [Mumford–Tate manuscript](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf) and the standard conditional uniformity result of P. L. Pacelli, *Uniform boundedness for rational points*, Duke Math. J. 88 (1997), 77–102, on the fibered-power implication of Lang. The comparison only uses its qualitative conclusion.
+- [IR59](research/independent/61-recurrences.md) uses the algorithm of Theorem A at the Vojta pin of IR51, the classical height machine, resolution and principalization in characteristic zero, smooth projective refinements of rational fans, Kronecker approximation, Northcott finiteness and real closed field quantifier elimination. The determinant, stabilizer, effectivity and one-sided estimates used in the transfer are proved in the note.
