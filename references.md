@@ -595,3 +595,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Absolute q-Witt plane indices (IR71)
 
 - [The minimum and trace estimate](research/independent/73-absolute-planes.md) use HQ1, IR52 §2, IR70 and IR70a. Basic trace duality, the monogenic different and the different tower law are as in Serre, *Local Fields*, chapter III. [The sharp ramification calculation](research/independent/73a-qwitt-different.md) proves the necessary and sufficient coefficient criterion directly by imposing the individual cyclotomic conditions. The orbit-frame example uses the finite-field Moore determinant.
+
+## A fixed marked surface and sharp discriminant cost (IR72)
+
+- [The joint estimate](research/independent/74-marked-surface.md) uses the local splittings of AHE1–2 and the ordinary height and resolution conventions of IR47 and IR58. [The radical construction](research/independent/74a-hodge-all-sharp.md) and [the quadratic isogenies](research/independent/74b-hodge-quadratic.md) use the classical two-variable $S$-unit theorem for distinctness of the fields, density of irrational rotations, elementary Weierstrass changes, the period formula of AHE2 and the elliptic integrals of IR30. The sharpness direction is independent of the December preprints. The conditional converse uses [[V] Theorem A](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex#L252-L265).
