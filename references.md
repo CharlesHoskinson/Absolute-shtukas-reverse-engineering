@@ -563,3 +563,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Exact q-Witt minima (IR63)
 
 - [IR63](research/independent/65-qwitt-minimum.md) uses the primitive incidence and discriminant inputs of IR62, Kronecker's theorem on algebraic integers with all conjugates on the unit circle, the supplementary law of quadratic reciprocity for two, Mertens' product theorem and the prime number theorem. The comparison with [TN2](manuscript/34-trace-norm-obstruction.md) keeps the change of trace normalization explicit.
+
+## Sharp q-Witt rank cost and exterior comparisons (IR64)
+
+- [IR64](research/independent/66-qwitt-rank.md) uses IR62–63, Mertens' estimates, the prime number theorem, Hölder's inequality and Cauchy–Binet. Its uniform sharpness statement is for the prescribed Parseval metric. The exterior minor identity and the two families of projections are proved in §§6–7.
