@@ -591,3 +591,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Fixed planes in q-Witt orders (IR70)
 
 - [The filtered recursion](research/independent/72-qwitt-filtered-planes.md) uses HQ1, QL1 and the Teichmüller divisibility test of IR55. The slope argument is given directly for the rational filtered space. [The global estimates](research/independent/72a-qwitt-prime-slopes.md) use the ordinary functional equation, finite-order continuation and class number formula for the Dedekind zeta function, Dirichlet's unit theorem, Mertens' estimates and the fixed-extension prime number theorem for Frobenius classes. For the last input see Lagarias and Odlyzko, *Effective versions of the Chebotarev density theorem*, in *Algebraic Number Fields*, 1977. The estimate uniform in the field is proved separately in §4.
+
+## Absolute q-Witt plane indices (IR71)
+
+- [The minimum and trace estimate](research/independent/73-absolute-planes.md) use HQ1, IR52 §2, IR70 and IR70a. Basic trace duality, the monogenic different and the different tower law are as in Serre, *Local Fields*, chapter III. [The sharp ramification calculation](research/independent/73a-qwitt-different.md) proves the necessary and sufficient coefficient criterion directly by imposing the individual cyclotomic conditions. The orbit-frame example uses the finite-field Moore determinant.
