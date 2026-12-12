@@ -1,0 +1,10 @@
+# What the support comparison uses
+
+Source audit for [IR36 §§2–3](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/0045463cb6c0e5f84f68f6917c0ce4f5c1e6c260/research/independent/38-supported-map.md) and [Trace](Trace.md). The version and digest list identifies the copies read. Page numbers count PDF pages.
+
+* [Kipp, Theorem 4.1.3, pp. 58–59](https://arxiv.org/abs/2608.15744v1) gives the six operations in the stated setting, weak properness in (C), twists and smooth duality in (E–F), and the comparison for dualizable objects in (G). To apply this to a Cartier support one still has to identify its chosen fundamental class and show that the resulting integration commutes with the two endpoint maps.
+* [Binda, Lundemo, Merici and Park, Theorem 3.20, p. 26](https://arxiv.org/abs/2312.13129v3) represents prismatic and filtered prismatic cohomology by oriented spectra for X in FlQSm over a quasisyntomic base. Page 27 describes the syntomic fiber. Applying orientation on smooth charts does not by itself establish descent of a prescribed supported map on singular charts.
+* [Park, Construction 4.2, p. 12](https://arxiv.org/abs/2404.04082v2) models an affine regular sequence by derived pullback from the origin, interpreted locally using animated log rings. Corollary 4.4 concerns exterior cotangent powers. Identifying a chosen syntomic Thom class across this pullback needs compatible comparison maps.
+* [Bhatt and Lurie, Remark 8.4.2, p. 197](https://arxiv.org/abs/2201.06120v1) gives pullback (46). For an already derived p-complete ring the right vertical arrow is an equivalence, so the left one is too. This compares ordinary complexes. Passing to supported objects with both prescribed paths requires naturality of the entire diagram.
+
+These checks isolate the missing identification on the root nerve. For each face one needs the same support, its base change map, and compatibility with the two marked homotopies. A scalar trace test can disprove a proposed diagram by forgetting those paths. Agreement on that test alone cannot supply the diagram.

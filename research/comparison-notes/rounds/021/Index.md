@@ -1,0 +1,21 @@
+# No boundary index at five for weight four and simple contact
+
+Use the actual [CB98](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a8adec04d058dcc97df31891845b288eeced5bef/research/grh-comparison/91-compact-support-and-jet-determinants.md) marked lattice with the AP19, AP20 and AP42a hypotheses of [Dual](Dual.md). At 5 assume all three channels active and depth one. This includes AT-1. Then on the unmodified rational line with f(z)=1,
+
+    a₅ = t₅ = 0.
+
+In particular the 5 factor of I in CB98 is one. Here a₅ is the global integral-image exponent on z and t₅ the local mixed exponent. This makes the boundary and full compact-support evaluation lattices equal on this line at coefficient 5. It says nothing about other directions in compact-support cohomology or the first-jet Euler factor at coefficient 2.
+
+## A global representative without the sum denominator
+
+Choose j different from the isolated channel and n_j a 5-unit. The cyclic difference ξ_j is −24 times a difference of the original Eisenstein classes, since [AP19](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d7b5a1c8e77d223c73793afb0aead2520bb31c1f/research/additive-period-geometry/09-eisenstein-arithmetic-lattice.md) acts on the sum-zero space by the difference eigenvalue. The AP20 smoothing argument **before** applying the inverse residue matrix uses C=13 at 5. Both 4·4! and 13⁶−1 are units modulo 5. Thus each original class has an integral global representative in ordinary symmetric cohomology. In particular ξ_j/n_j is integral. No denominator from the sum eigenvalue 252/5 enters. If the global construction is first performed on the absolute group, the integral representative descends to the specified ramification set whenever the rational indexed class does and the coefficient is unramified outside it, as assumed in CB98. On the kernel of the map to the unramified-outside-S quotient the coefficient action is trivial. A cocycle there with zero rational restriction is an identically zero lattice-valued homomorphism.
+
+In the AP70 mixed coefficient ξ_j/n_j represents z because the rational marks are killed. Thus a₅≤0. Localization gives an integral mixed representative at 5 too, so t₅≥0. This supplies a second integrality argument independent of the local division of the cyclotomic constant in Dual.
+
+## The local test only needs simple contact
+
+Relabel cyclically so i is isolated and j is next. As in Dual use the odd difference X=ξ_i and even combination Z=ξ_j+ξ_i/2+η. Under a switch of the moving points the odd difference changes sign and Z is unchanged. The normalized valuation is the isolated coordinate, so the valuation functional has values 1,0,0 on η,X,Z. The commutator at 5 takes a unit on X and vanishes modulo five on η,Z by AP35. The first-bottom test of Dual on Z uses only that t has depth one. In detail work on the subgroup fixing the cyclotomic tower and all 5-power roots of 5 and 6. It fixes all rational radical towers by the decomposition of the pro-5 completion of the multiplicative group. Thus the same tame-character exclusion applies to the norm digit of order three for t². No particular leading unit of t is needed. The higher even indices vanish in that test modulo five, and the coefficient 3/2 at index two is a unit. Integral restriction on η and X follows from the same positive-index formulas. Hence the evaluation matrix on η,X,Z is invertible over ℤ₅.
+
+For v=Σ n_r g_r, its coefficient on X modulo η,Z is (n_j−n_l)/2, a unit since n_i is divisible by five and n_l=−n_i−n_j. Also ξ_j=Z−X/2−η. To check the full change of basis, v=(n_j−n_l)X/2−n_i Z+n_i η, since Z=3(g_j+g_l)/2. Its determinant with η,ξ_j is n_j up to sign. Thus the integral dual that kills η,v and takes value n_j on ξ_j exists and lifts through the actual mixed sequence as in Dual. It takes value one on z. This gives t₅≤0 and prevents a global division of z by five, so a₅≥0 as well.
+
+The CB98 index calculation follows on the stipulated common global lattice. No uniform assertion at higher contact or other exceptional primes follows. In particular the argument uses a third local coordinate beyond the two projected logarithms of [Result](Result.md).

@@ -1,0 +1,29 @@
+normalized exact norm identities [(2, 34, 6, 1, 1), (-1505, 21, 7, 2, 17), (10965, -10965, 0, 1, 1)] swap correction [(0, 2), (0, 4), (1, 2), (1, 3), (1, 5), (1, 6), (2, 5), (4, 5)]
+global vertices, generator edges, checked non-tree edges, witnesses: 32768 163840 131073 12
+E[16]: 2048 matrices, (lambda^-1, mu, transfer sign) on generators ((1, 0, 0), (2, 0, 0), (4, 4, 1), (0, 0, 0), (0, 1, 0))
+Z signed sections 32768 checked right edges 163840
+local 0 v [8, 0, 24, 0, 8] q3 [0]
+rational 0 0 hint [0, 0, 0]
+local 2 v [0, 24, 8, 29, 8] q3 [1, 1, 0, 1]
+rational 2 1 hint [0, 0, 0]
+local 3 v [0, 24, 8, 29, 12] q3 [1, 1]
+rational 3 0 hint [0, 0, 0]
+local 5 v [2, 11, 5, 11, 10] q3 [0, 1]
+rational 5 0 hint [1, 1, 0]
+hint variation 5 119/215 [0, 0, 0, 0, 8]
+hint variation 5 10 [0, 0, 0, 0, 8]
+word 5 0 (-41, -164) g (89, 148, 88, 149) k [17, 44, 18, 47, 57, 37] base 1 fourth 1
+local 7 v [0, 29, 24, 24, 24] q3 [0, 1]
+rational 7 0 hint [0, 0, 0]
+hint variation 7 119/215 [0, 0, 0, 0, 16]
+word 7 0 (-9, -27) g (119, 230, 0, 1) k [8, 58, 19, 41, 13, 51] base 4 fourth 1
+word 7 1 (10, 30) g (489, 124, 48, 265) k [0, 0, 62, 40, 8, 62] base 6 fourth 0
+local 17 v [3, 21, 8, 24, 0] q3 [0, 0]
+rational 17 0 hint [1, 0, 0]
+word 17 0 (11, 82) g (433, 356, 0, 1) k [58, 16, 26, 59, 39, 9] base 5 fourth 0
+word 17 1 (-10, -90) g (505, 460, 16, 105) k [20, 0, 54, 38, 62, 34] base 6 fourth 0
+local 43 v [20, 11, 9, 11, 20] q3 [1, 1]
+rational 43 1 hint [0, 0, 0]
+hint variation 43 119/215 [0, 0, 0, 0, 16]
+word 43 0 (-1, -68) g (407, 486, 408, 485) k [49, 30, 15, 35, 43, 9] base 4 fourth 0
+constant mod 8 2 hint mu 10 6 [0 1 0]

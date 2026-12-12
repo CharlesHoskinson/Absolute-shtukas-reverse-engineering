@@ -1,0 +1,14 @@
+# Reconciling the strict 119 pairing with IR15
+
+[IR15](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/c1f533ad73416ab7078748f0f92f315f0ea1efa0/research/independent/16-strict-119.md) and [Round 32](../032/Second.md) both obtain a zero pairing and conclude that the prescribed mod-eight class lifts integrally. The local totals differ. In order 2,3,5,7,17,43,real and modulo 128 the two rows are
+
+    Round 32    64 64 32 96 64 64 0
+    IR15        64 64 96 32  0  0 0
+
+The [comparison](switch.py) keeps the local equations, frames, Artin arguments and rational corrections of Round 32. First substitute just the four IR15 Steinberg terms in the Round 32 basis, eliminating 43, and recompute the swaps by the Round 32 rule. This recovers the first row exactly. Next retain those terms and substitute the raw IR15 swaps with the rational 43 root chosen multiplicatively using 43=2⁵·3/(5u²), u²=96/215. This recovers the second row exactly. In particular this change does not replace the marked roots of μ and 540.
+
+Here is why this second change has precisely that effect. Write A for the nine Kummer exponents in the order −1,2,3,5,7,17,43,u,z of IR2c. Substitute 5A₂+A₃−A₅−2A_u for the exponent of 43, with the subscripts here naming radicands. Compare the quadratic form of twice the IR15 swap list with the recomputed swap list, collecting both orders of each off-diagonal monomial. In the [exact matrix comparison source](switch.py) the only difference modulo eight is 4A₃². The tensor equality alone cannot detect a change of four in a diagonal swap since it contributes twice to the tensor. The scalar primitive has multiplier 16 in this convention. Thus its change modulo 128 is 64χ₃.
+
+On summing over places of the quadratic field above p, local norm compatibility reads this character on the norm of the argument. In [Round 32](../032/Result.md) the norm is μ/5⁴⁰ with μ=119/215, since the radical ratio has norm one. Hence the sign is the Hilbert symbol (3,μ) at p. At two μ is one modulo eight and at three it is one modulo three. At each of 5,7,17,43 its valuation is odd and 3 is a nonsquare. At infinity the sign is positive. These are exactly the four differences. They add to zero modulo 128. The two rows are compatible choices of global primitive.
+
+The upstream replay includes the 49 tensor coordinates and the strict local cases. [IR16](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/c1f533ad73416ab7078748f0f92f315f0ea1efa0/research/independent/17-projected-lift.md) also reproduced the five projected reductions on 32,768 matrices for both character values. This check does not identify the particular mod-sixteen reference with [Round 33](../033/Result.md) at higher precision. The two computations share earlier arithmetic inputs. No claim of independent P0 review or priority follows.

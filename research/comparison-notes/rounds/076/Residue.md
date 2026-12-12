@@ -1,0 +1,37 @@
+# Removing the vertical log directions from generic periods
+
+Local conditional deduction pending independent review. Work with finite coefficients Λ=Z/M, M=5^n. Write C(Y) for ordinary syntomic cochains, including all twists, and C(Y;S) for the ordinary unit cochains on the simultaneous saturated infinite root nerve of a list S of free log generators. Write L(S)=fib(C(Y) → C(Y;S)). These are scalar cochain objects. A statement about their sections does not identify a solid object by testing only the unit.
+
+## Comparison inputs
+
+Use the single regular Cartier identification of [IR36 §2](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/0045463cb6c0e5f84f68f6917c0ce4f5c1e6c260/research/independent/38-supported-map.md) with the compact deformation orientation of [GT37 §1](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a8adec04d058dcc97df31891845b288eeced5bef/research/grh-comparison/62-vertical-cartier-endpoints.md). Require it on the bounded quasisyntomic charts below, also after adjoining the other root variables and ratios, naturally on the resulting diagrams. Use the multiplicative linearity over graded ordinary cochains, Tor-independent naturality, and the actual weighted deformation comparison described below. These are geometric hypotheses. GT37 literally treats dyadic charts. The use at five and the extension to this family are part of this reconstruction.
+
+Let t be a regular equation on Y with center D. For another finite list S, adjoin its roots first. Then at twist b
+
+    fib(C(Y;S) → C(Y;S,t)) ≃ C(D;S|D)(b−1)[−2].             (1)
+
+Here and subsequently the twist on the left is b. Indeed a free root chart at finite level is monic finite free, with independent monic unit ratios in each nerve degree. Taking the completed tower is completely flat. For the five-flat noetherian ambient charts and bounded Cartier quotients used here the finite stages have the same bound on five-torsion as their base, and the same holds for the completed tower. Thus t remains regular on the ambient stages and the center is the pulled center, with the other roots and ratios. The chart rings are completed filtered colimits of flat complete intersection extensions, preserving quasisyntomic amplitude. Use (oriented) single-equation Thom at each vertex and take the limit. Face maps need not be flat. Their pullbacks of the equation are Tor independent since t stays regular. Independent free generators give the product nerve, computed by iterated totalization by descent in each direction, equivalently by the cosimplicial diagonal. Fibers commute with this limit. No localization has yet been made.
+
+## Vertical comparison
+
+Suppose Y is finite five-flat over Z₅ with the indicated chart hypotheses and r^M=5 on Y. Let S consist of constants u_j 5^{h_j}, with rational five-adic units u_j and h_j≥1. Two assertions are needed.
+
+**First**, C(Y) → C(Y;S) becomes an equivalence on inverting the common base class ξ of [IR36 §3](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/0045463cb6c0e5f84f68f6917c0ce4f5c1e6c260/research/independent/38-supported-map.md). The same holds for the single chart r. Add one generator at a time using (1). The right side of (1) is a module over C(D) even if the remaining log equations on D are zero divisors. The center is killed by a power of five. Hence C(D)[1/ξ]=0 by the ordinary finite-coefficient generic comparison of IR36 §3. In particular some power of ξ kills its unit by the filtered colimit description, so it kills the entire module. This uses no commutation of localization with root totalization and no Thom assertion for a zero divisor. For r use that the center is killed by five.
+
+**Second**, every localized period obtained from an integral class in H^q C(Y;S)(b) comes from an integral class in H^q C(Y)(b), with the same coefficient precision. Use maps of charts giving cochain arrows
+
+    C(Y;S) → C(Y;5) → C(Y;r).
+
+The first sends the jth log generator to h_j times the generator plus the log unit u_j. The second sends the generator to M times the generator. These are morphisms on log structures over the identity and act on roots by tensor powers with the trivialized unit lines. They require no choice of compatible roots of u_j in the base ring.
+
+For clarity the decisive second arrow must act on the **fiber** for 5 by M times restriction to r=0. Here is the deformation argument required for that comparison. For thin equation r and thick r^M use the map of deformation charts
+
+    s x = r,   t y = r^M,    t = s^M,   y = x^M.
+
+On the other charts r v=s one has v ↦ v^M in the target coordinate, and the maps agree on overlaps and extend by the power map at infinity. They respect the transforms with the log generator taken to M times the generator. At parameter one this is the actual log chart comparison. At zero it is the normal power map over Y/(r) → Y/(5), with the relative hyperplane class pulled back to M times itself by the additive first Chern formula and its infinity trivialization. The relative projective bundle splitting and the compact deformation identifications therefore give M times restriction on the oriented fibers. This uses naturality of the deformation arrows for this explicit map, as in [GT37 (3)](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a8adec04d058dcc97df31891845b288eeced5bef/research/grh-comparison/62-vertical-cartier-endpoints.md). The ordinary Gysin relation of [AP126](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d7b5a1c8e77d223c73793afb0aead2520bb31c1f/research/additive-period-geometry/69-absolute-cartier-residue-and-base-transfer.md) by itself would not identify the map on log fibers. Both r and 5 are regular on Y, and this calculation does not invoke transversality between their centers.
+
+Consequently the boundary of the image in H^q C(Y;r)(b) is zero modulo M by naturality of the fiber sequences. Exactness lifts it to H^q C(Y)(b). All arrows under C(Y) become the same identification after localization by the first assertion. This proves equality of periods before any splitting extension. The lift can depend on choices. No vanishing of the original boundary or uniqueness of the integral lift is needed.
+
+## Source scope for the weighted step
+
+[Brox A149](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/ad742051d4e3005e7faf8f459f7cb9d446658b93/checkpoints/F0-5c-A29-cartier-norm-nonmatching-residual.md) writes the same power deformation for an arbitrary positive integer m on its good-field principal chart. [Park, Corollary 5.6, PDF page 15](https://arxiv.org/abs/2404.04082v2) gives logarithmic Gysin sequences for the stated theories on fs log schemes with log quasisyntomic p-completions. Here Y=C_a is finite free complete intersection over Z₅, and its closed rings at 5 and r are bounded complete intersections. The chart sx=r is a hypersurface over Y with regular equation by its leading monomial. The same holds for ty=5. Adding the chart for x replaces the polynomial coordinate x by the free monoid variable with the same relation, and likewise for y. The parameter infinity chart is a product with the usual smooth log boundary. These checks account for the local complete intersection presentations. Applying the deformation argument to the ordinary saturated-root theory still requires the comparison to that theory, with its orientation and maps. Park's statement alone does not supply this identification.

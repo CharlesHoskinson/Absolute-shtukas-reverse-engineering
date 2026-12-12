@@ -1,0 +1,17 @@
+prime 617 roots 194 294 150 flip 0 difference 0x10cc50
+prime 617 roots 194 294 150 flip 1 difference 0x9979
+prime 617 roots 194 294 150 flip 2 difference 0x6629
+prime 617 roots 194 294 -150 flip 1 difference 0x3300
+prime 617 roots 194 -294 150 flip 0 difference 0x400
+prime 641 roots 154 134 101 flip 0 difference 0x1919
+prime 641 roots 154 134 101 flip 1 difference 0x40
+prime 641 roots 154 134 101 flip 2 difference 0xa0
+prime 641 roots 154 134 -101 flip 1 difference 0xf59
+prime 677 roots 26 208 241 flip 0 difference 0x343
+prime 677 roots 26 208 241 flip 1 difference 0x1fc
+prime 701 roots 135 280 190 flip 0 difference 0x10
+prime 701 roots 135 280 190 flip 1 difference 0xa
+prime 701 roots 135 280 190 flip 2 difference 0x3
+necessary rank 14 dimension at most 7
+rational image rank on rows 4
+combined rank 21

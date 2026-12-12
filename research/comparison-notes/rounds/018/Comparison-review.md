@@ -1,0 +1,29 @@
+# Review of the whole-blowup ordinary comparison
+
+**Verdict.** Comparison.md proves the claimed ordinary structure-sheaf calculation and conditional joint lifting criterion. I found no missing chart or numerical factor. The scalar lower bound requires the specified composite, or additional assumptions such as the projection formula below. It does not follow just from the ambient supported trace in AP177.
+
+## Charts and derived reduction
+
+I compared AP177 §§1–4, AP181 §§1–3 and AP176 §2 in snapshot d7b5a1c8, plus AKS36 §§1–3 and AKS38 §1 in the local main snapshot. In AP177 the raw and strict rows initially have one root. Comparison.md pulls back the free monic second cover on the affine Z chart. This distinction matters for the multiplicity M and for the final Kummer discussion. The total divisor lies over the raw affine divisor. The second cover of that support is finite, hence proper over the root base even though the chosen affine ambient chart itself is not proper over that base. Invertibility of 1−Z follows on the raw row from the geometric sum with denominator 1−b^M a and hence on the total divisor by pullback. One should not invert V on the entire first chart.
+
+Before reduction, the second chart embeds into the Laurent overlap with positive coefficients divisible by b^i and arbitrary nonpositive coefficients. The first chart supplies every nonnegative power. Thus the difference map is onto and the intersection is B[bV]. Appending the free W basis preserves exactness. Multiplication by g is injective termwise because the first-root charts embed into the Laurent domain and the second cover is free. Taking its cofiber computes the ordinary total structure sheaf and leaves precisely C in degree zero. The strict divisor on the second chart has s invertible, so it contributes nothing outside the first chart to the strict row. The restriction is exactly AKS36's diagonal inclusion, with b taking the role of its nonunit scaling.
+
+The ambient Čech terms and multiplication cone are B-flat term by term. Derived reduction of the whole calculation therefore gives the finite free rows modulo p^N. This does not justify quotienting individual reduced charts by g and dropping their negative cohomology. The long exact sequence for the integral kernel sheaf gives H¹=D/C and vanishing in the other degrees. In the reduced cofiber, each diagonal entry of r-order e=vi contributes modules of length min(e,MN) in both degrees −1 and 0. Equivalently these shift to degrees 0 and 1 for the derived kernel. The local base-linear lift of AKS38 on the strict neighborhood does not remove the whole-blowup connecting class. AP181's stronger local A-linear test involves a different linearity condition.
+
+## Scalar, marked and trace tests
+
+For the scalar equation i s=α id the last V power is necessary, and diagonal division works simultaneously for all basis columns. At precision p^N this is the ideal membership α∈(b^(M−1),p^N). I independently recomputed the six lengths and all 36 exponents for N=1 through 6. The table agrees.
+
+For the marked criterion both target arrows and the comparison must have the displayed tensor description, including comparison homotopies. Knowing only the underlying source and target modules would not supply it. Under this assumption finite free direct sums give the exact diagonal image in cohomology, including for torsion coefficients. The general cofiber formulation is exact on classes. It does not select a preferred lift or provide multiplicativity. The example has joint quotient D²/{(bx,bx)}. The difference map kills that diagonal, and a raw lift requires the difference to lie in i(C). For the stated pair this is also sufficient by lifting its second entry with first entry zero. The obstruction ideal is exactly (b^(M−2)). This verifies the distinction from the separate tests in AKS36 §3.
+
+The trace formula holds by taking the W trace first and then tracing the first-root algebra. I checked diagonal multiplication entries on the basis in degrees M=3,5,7. The constant-coefficient projection preserves this scalar trace and the unit. It is only B-linear.
+
+**Additional hypothesis that changes the trace conclusion.** Suppose s:D→C is C-linear via i, equivalently satisfies the raw projection formula, and Tr_C s=α Tr_D for all inputs over the integral DVR. For c∈C and d∈D, trace compatibility and the projection formula imply
+
+    Tr_D(i(c)·(i(s(d))−αd)) = Tr_C(c s(d))−α Tr_D(i(c)d) = 0.
+
+Over the fraction field i is an isomorphism and the row is étale: both roots are units and M is invertible. Its ordinary trace pairing is nondegenerate. Therefore i s=α id generically and integrally by torsion-freeness. This restores the conductor test, with sufficiency by the diagonal reverse which is C-linear by injectivity of i. Without the projection formula the proposed counterexample stands. Nor does this argument work at arbitrary finite precision, where the multiplication trace can vanish identically. It says nothing about an oriented gauge trace without an identification with this pairing.
+
+## Scope of the upstream comparison
+
+AP176's first-bottom class is an ordinary syntomic overlap obstruction before adjoining the second splitting root. Its finite Kummer factor vanishes on the second-root cover. Restriction of scalars for modules must not be confused with that base change or a trace. AP177's ambient open-complement pushforward has a specified oriented trace, leaving a lift to the single-total logarithmic support and its two native marks to be constructed. AP181 treats the local single-generator comparison near the strict chart. None of those facts identifies the marked targets as the base tensor diagram used in Comparison.md. The whole-blowup result consequently supplies a conditional necessary test for that diagram and a direct computation for ordinary residue sheaves only.

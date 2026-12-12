@@ -1,0 +1,27 @@
+# A necessary test for the cleared homogeneous column
+
+Local conditional deduction at the 215/96 calibration. The following specifies the comparison being excluded. It uses the split fourth symmetric gauge on [AP171](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d7b5a1c8e77d223c73793afb0aead2520bb31c1f/research/additive-period-geometry/105-five-finite-gauge-and-exterior-defect.md) at 25, and at deeper levels the compatible tower of [IR35](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/0045463cb6c0e5f84f68f6917c0ce4f5c1e6c260/research/independent/37-branch-periods.md) and [IR41](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/31134a40579252a4a70c6bebb61b771dc4203038/research/independent/43-marked-trace.md). Work at M=5^n, n≥2. Reduce coefficients to 25 and specialize at the marked point. Use the compatible roots and test field at this n.
+
+## Which single-product comparisons are excluded?
+
+Assume after forgetting the two paths and projecting to the depth-two top cubed times the common bottom that the following holds.
+
+1. The raw scalar input is the Thom realization for **one** monic Cartier product of distinct positive factors W^M−a_i, on the original rational-unit root base. Its comparison and integral are those of [Trace](Trace.md). We allow any class on this quotient, with no requirement of being divisible by five or extending the individual strict row values.
+2. There are at least two higher-contact factors with no contact-one factor, or there are both root-channel parameters ±t_* and at least one higher-contact factor. More generally the second case can be replaced by any m≥3 with Σ a_i≡0 modulo 25. The split coefficient is pulled from the base with the same projection over the entire product.
+3. The prescribed integrated ordinary image on this test is the original strict positive contribution of the depth-two endpoint to the commonly cleared homogeneous column, up to a unit. The other tops are projected away. No change of the positive value by an independent isolated contribution is allowed.
+
+Under these assumptions the comparison cannot lift the column, even on its single specified value. This also holds for stable reductions of finite products satisfying the hypotheses at each sufficiently late stage with compatible integration. No continuity of an infinite Cartier product is assumed.
+
+Indeed [Trace](Trace.md) fixes every integration weight at one. [Sum](Sum.md) now gives zero for the entire raw image. In particular the two root-channel parameters cancel since one is minus the other. The actual three half-nomes have depths 1,5,2. In the positive-index lists of [Theta](../061/Theta.md) only the two odd moving signs at index one in depth one have contact one. The first positive even index already has contact two. Thus a joint product containing the full positive lists with distinct factors satisfies the arithmetic condition, including when the root channel is available. This is a test of the specified single-product realization. Its existence as the actual simultaneous logification is not presumed.
+
+## Detecting the strict value
+
+Let v be the primitive homogeneous mark of IR41. After reduction modulo five its strict j=1 value is 64(n₊−n₋) D_{2,1}. The moving labels differ by ±23, so this is nonzero by IR40 and IR41 at every n here. At the level of [Marks](../061/Marks.md) the common clearing changes the primitive formula to five times that column, up to a unit. In particular the coefficients become −120 times the marked integers instead of −24 times those integers. The strict value modulo 25 of the cleared column is the coefficient inclusion of the nonzero residue. This inclusion on field H¹ is injective since H⁰ of the twist reduces surjectively in the presence of μ₂₅. The test uses the specified integral representative, with no division of an unknown raw lift.
+
+The primitive obstruction has order at least 25 before reducing coefficients, and the commonly cleared one at least five, since the test factors through the cokernel and gives these orders in the target at 25. At n=2 these lower bounds are exact for the primitive class and its fivefold multiple in the underlying linear obstruction group, since it is killed by 25. This does not assign an order to an arbitrary choice of higher paths.
+
+## Simultaneous fiber and limitations
+
+Given the forgetful square of [IR41 §4](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/31134a40579252a4a70c6bebb61b771dc4203038/research/independent/43-marked-trace.md), any simultaneous lift would project to an underlying lift. Equivalently the cokernel injects by the connecting map in the exact sequence for the comparison fiber. A change of paths alone cannot change this nonzero projected obstruction. This implication requires both the square and the specified realization. It does not construct that square for a different support theory.
+
+The equal-weight opposite pair in isolation is a real exception by [Pair](../073/Pair.md) at n=2. Independent input classes on smaller products, signs assigned unequal external weights, new smaller contacts, unspecialized coefficients without this projection, or a lift only after additional base extension need separate tests. For scalar external weights c_i acting on one joint input, Sum still gives vanishing when Σ c_i a_i≡0 modulo 25. No inference of a global degree inequality or of P0 exit follows.

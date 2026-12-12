@@ -1,0 +1,29 @@
+# Audit of Uniform.md and Joint.md
+
+**Verdict.** Both arguments hold under their stated hypotheses. Uniform.md is a determinant on three separate rows. Joint.md proves preservation on the first-bottom associated quotient at the marked 5-adic fiber, weight four. One cannot automatically extend that integral preservation to every odd prime and weight.
+
+## Direct determinant
+
+[AP161 §3](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d7b5a1c8e77d223c73793afb0aead2520bb31c1f/research/additive-period-geometry/97-filtered-joint-carrying-and-uniform-matching-bound.md) supplies the translation basis p,1+p for odd matching primes. On the cyclotomic kernel the first shear coefficient of X^k is k. Taking the commutator in the stated order contributes k times the alternating product of the two Kummer coordinate pairs. The period is t² and its first coordinate is 2e. Thus the row multiplier on the adjusted logarithm is 2ke/log_p(1+p), including when p divides k or e. The unit-part subtraction is L−ρ log_p(t). An orientation change of the commutator changes an overall sign.
+
+Place the common isolated label last, with the other two in one fixed order. In [AP35 (35.1)](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d7b5a1c8e77d223c73793afb0aead2520bb31c1f/research/additive-period-geometry/18-all-cusp-exterior.md), the moving sum is A(H₂−2^kH₄′), and the isolated term is A 2^k(−H₂+H₄′). Their sum times 1/[b_k(1+2r_k)] is exactly A 2^k H₂/b_k. Twice the isolated term minus the moving sum gives A[−(2^(k+1)+1)H₂+3·2^kH₄′] before multiplication by α. Only the first, moving-difference column depends on the moving signs. Those signs can be chosen separately per row without changing the lowest determinant order. An endpoint-dependent reassignment of the isolated index would not justify this calculation.
+
+The column conversion has determinant ±6·2^(2k) A³α²/b_k, and the indexed change has determinant ±6. Both cancel in the rational calculation, including p=3. The cancellation alone gives no unimodular integral change at 3. The leading coefficient of each input series is one. For m≥2, ord_p(m)<m−1 for odd p, hence no later term ties it at positive integral depth. Pairing powers 4,2,1 with increasing depths gives the unique minimum. For depths d,d+1,pd, the power contribution is (p+6)d+2 and the logarithmic row adjustment is 2 ord_p(d)+ord_p(d+1)−2. This verifies (1) and its specialization, including p=3,d=1. The binomial final term has depth pd>d+1 in the stated odd range. No dyadic conclusion is justified.
+
+## Marked comparison after compression
+
+[AKS23](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a8adec04d058dcc97df31891845b288eeced5bef/research/grh-comparison/87-three-channel-kummer-compression.md) gives relation coefficients (286,502,477) in the original order (*,0,1), hence (286,477,502) in increasing depth order. All are units. The change of lift of a top by a bottom vector does not affect the cubic associated quotient, since the evaluated top term vanishes on the commutator. The quotient by the relation has two independent top basis vectors X,X′. The three cubic columns have a 3-by-3 minor ±3A²B using the pure rows and the X²X′ row, where A,B are the unit coordinates of the remaining top. This provides an integral left inverse onto the three-row test. For the stacked pair of differences the same projection recovers the three original entries, with the root appearing twice with a minus sign. There is no division by two in this recovery.
+
+Consequently the tested marks preserve their elementary divisors for unit weights. For ξ=g_a−g_b and ξₐ=g_b−g_c, v=215ξₐ+96ξ, so ξₐ+η and −96ξ/215 agree modulo the rational marked plane. The selected integral column has determinant order 11 with the two marks and the moving ξ column has determinant order 12. The saturation removes exactly two powers of five. Thus the selected evaluation is zero modulo 5⁹ and nonzero modulo 5¹⁰ in that free quotient. This is an assertion about the associated quotient evaluation. The calculation does not measure divisibility in all lower filtration layers of a full cohomology class.
+
+For nonzero weights, the three mark minors use row pairs (1,2),(1,5),(2,5). Their respective unweighted orders are 2,6,8. The η orders are 1,3,10 and v has orders 0,1,5, so each minimum is unique. The weighted residual formula simplifies to
+
+    max(3+s₁, 5+s₂, 9+s₃)
+
+with subscripts in depth order. Negative valuations require the rational interpretation in Joint.md. A vanishing weight cannot be inserted by taking a limit in this formula, since the detected rank drops. Each remaining pair has nonzero minor, hence fills its two-dimensional rational target.
+
+## Boundary of an all-weight compression claim
+
+When two tops are a basis and A,B are units, set m=k−1. For m≥2 the pure rows leave the third column with mixed entries binom(m,i)A^i B^(m−i). Thus the extra index in the saturated three-column lattice is the p-part of the gcd of the interior binomial coefficients. It is p for m a positive power of p, otherwise one. Indeed modulo p the digit factorization of (1+X)^m gives an interior nonzero term unless m is a p-power. For m=p^a the coefficient at i=p^(a−1) has valuation exactly one by binom(m,i)=(m/i)binom(m−1,i−1) and the same digit factorization. This agrees with AKS23. At k=2 there is no mixed row and the projected span has dimension at most two. Nonunit top coordinates also require a new index calculation. This explains why the direct determinant at p=3,k=4 cannot by itself imply a primitive integral cubic comparison.
+
+A check covered 96 combinations of odd prime, weight and depth for the determinant factors and rearrangement, 343 signed valuation triples for the weight formula, and all 16 pairs of nonzero residues for the mixed cubic minor at five.

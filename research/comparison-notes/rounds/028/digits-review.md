@@ -1,0 +1,15 @@
+# Finite digit audit
+
+[Digits](Digits.md) is valid with the stated assumptions. The bare quotient by 16 at level six requires the D correction if only η is normalized. The sentence about dispensing with D should be read with the following correction formula, not as an unconditional identity for the uncorrected quotient.
+
+## Which lifts are used
+
+For a global lift through n+j with integral local reductions through n, after subtracting integral residual representatives let the predecessor be in F_(n+j−1) by coefficient inclusion. Its reduction in F_(n−1) includes to the remaining class in F_n. The connecting map for the included class equals the predecessor's connecting map, by dividing the doubled cochain differential by twice the denominator. Hence the predecessor satisfies the lower local condition even if the map on cohomology is not injective. The precision gap j is preserved. Integral representatives and torsion subtractions lift through every level.
+
+[AP146](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d7b5a1c8e77d223c73793afb0aead2520bb31c1f/research/additive-period-geometry/85-strict-termination-and-all-synchronization.md) gives stable residuals for all local levels at least five. At four, the residual is stable for j≥2, and otherwise the extra direction is c₁. At three, j=3 gives I₆, namely c₁+c₂=0 by [CB93](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a8adec04d058dcc97df31891845b288eeced5bef/research/grh-comparison/79-exact-stable-rank-and-coupled-tail.md). In particular **two** extra levels already force D=0. Three remove the remaining binary ambiguity. For sharpness, J_(5,3) contains c₁. Its lift included from F₅ into F_(n+2) reduces through n to the inclusion of its locally integral reduction at three. The mod-eight evaluations on this reduction ensure the claimed toggle survives inclusion.
+
+## Row arithmetic
+
+The [mod-eight table](../027/Digits.md) gives η/4=H′/4=c₂+c₄ and Z′/4=R₇/4=c₁+c₂ on U₃. R₅ vanishes there by the square test at 5 in [Scalar](../027/Scalar.md). Also D is zero on U₃ and K, whereas D(g)=8 modulo 16 by [Socle](Socle.md). Thus D(x)=2^(n−1)j_g for the level-four coefficient bit j_g. If it vanishes, η(x)=0 gives 4k divisible by 2^(n−1), so k is divisible by 2^(n−3). Absorbing this multiple of y₁ into the U₃ term preserves c₁+c₂. The remaining top correction is exactly a bit times 1100. The leading failure patterns 1000 and 0100 are exchanged by this translation, and only 0000 and 1100 can represent zero.
+
+At n=6 with η alone normalized, η(g)=0 modulo eight still gives 8 dividing k. Both first entries of 4V(g) are 16 modulo 32, and a is odd. Consequently the A244 bit is Z′(x)/16 + D(x)/32 modulo two, equally with R₇ replacing Z′. The correction is necessary in general. Adding 4g changes η by zero or 32 modulo 64, removable by zero or 8y₁. That adjustment does not change either first entry modulo 32 or affect D. The two corrected answers agree. No concrete lift or digit is inferred.

@@ -1,0 +1,11 @@
+default(parisizemax,1000000000);
+P=polcompositum(polcompositum(x^2+1,x^2-1290)[1],x^2-25585)[1];
+q=polredbest(P);
+print("field ",q);
+b=bnfinit(q,1);
+print("class ",b.cyc," signature ",b.sign);
+S=concat([idealprimedec(b,p)|p<-[2,3,5,7,17,43]]);
+print("S size ",#S);
+print("S class ",bnfsunit(b,S)[5][2]);
+print("units ",#bnfunits(b,S)[1]);
+print("certification ",bnfcertify(b));
