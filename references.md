@@ -567,3 +567,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Sharp q-Witt rank cost and exterior comparisons (IR64)
 
 - [IR64](research/independent/66-qwitt-rank.md) uses IR62–63, Mertens' estimates, the prime number theorem, Hölder's inequality and Cauchy–Binet. Its uniform sharpness statement is for the prescribed Parseval metric. The exterior minor identity and the two families of projections are proved in §§6–7.
+
+## Homogeneous q-Witt lifts of moving planes (IR65)
+
+- [The lift](research/independent/67-qwitt-planes.md) uses HQ1, QL1–5, IR55–56, the residue lattices of IR58, weighted Minkowski as in IR61 and IR62–64. [The divided-power calculation](research/independent/67a-qwitt-divided.md) uses the ordinary symmetric algebra over the integer lattice with its usual factorial denominators. Both notes specify their conductor, metric and normalization conventions.
