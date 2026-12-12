@@ -559,3 +559,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Absolute slopes of the marked trace dual (IR62)
 
 - [IR62](research/independent/64-qwitt-slopes.md) and [IR62a](research/independent/64a-qwitt-simultaneous.md) use the local q-Witt and trace inputs of IR55–56, the cyclotomic discriminant formula, the product formula, Northcott finiteness, Mertens' estimates for primes and the prime number theorem. The Euclidean lattice bound is proved by Blichfeldt's packing argument in IR62 §4. The integral splitting criterion and both index filtrations are proved in these notes.
+
+## Exact q-Witt minima (IR63)
+
+- [IR63](research/independent/65-qwitt-minimum.md) uses the primitive incidence and discriminant inputs of IR62, Kronecker's theorem on algebraic integers with all conjugates on the unit circle, the supplementary law of quadratic reciprocity for two, Mertens' product theorem and the prime number theorem. The comparison with [TN2](manuscript/34-trace-norm-obstruction.md) keeps the change of trace normalization explicit.
