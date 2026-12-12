@@ -1,0 +1,37 @@
+# Arithmetic comparison notes
+
+Can a nonzero comparison carry the arithmetic relation through Frobenius and still have small norm at every place? This collection examines where the cost enters. It accompanies [the level-one lemma](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/pull/22) and the [CP-082 questions](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/issues/20).
+
+**The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
+
+## Three paths through the mathematics
+
+1. **Start with a scalar comparison.** [Extract an integral line map](rounds/094/Extraction.md) from a minimal active conductor. [Pull it back through a power map](rounds/094/Power.md) at cost at most log n. Then see [where rational abc enters](rounds/091/Equivalence.md) and [what a counting argument still proves](rounds/102/Progression.md).
+2. **Start with a Hodge lift.** [Two Frobenius endpoints](phase2/Report.md) give competing precision demands. The [cost of a fixed frame](rounds/001/Result.md) depends on the transport law. The [three-edge argument](rounds/039/Result.md) bounds an exceptional set on the high-dyadic grid. Neither controls the entire critical family.
+3. **Start with a plane and change fields.** [Moving planes](rounds/101/Moving.md) quantify the dependence on height. [The scalar Frobenius image](rounds/103/Orbit.md) computes a local obstruction. [The dyadic degree argument](rounds/104/Degree.md) allows overlapping translates and keeps the base unramified at two. This last argument is a proposed extension of IR71 and needs review.
+
+## Other entry points
+
+| Question | Read first | Limitation |
+|---|---|---|
+| Which differential data survive Frobenius? | [Local comparison](LocalComparison.md), [additive quotient](rounds/081/Quotient.md), [wild ramification](rounds/079/Wild.md) | A local construction does not supply an intrinsic global base. |
+| What does the weight-four calculation at five detect? | [Three endpoint tests](rounds/020/Result.md), [proper source](rounds/075/Cover.md), [vertical residues](rounds/076/Residue.md) | The full simultaneous supported comparison remains open. |
+| What is predicted at 96/215? | [Sign at 43](rounds/029/phase-review.md), [conditional bit](rounds/049/Result.md), [finite kernels](rounds/050/Kernels.md) | The normalized tuple (0,0,32) modulo 512 depends on the marked frames, global image and duality inputs. A separate cocycle witness is still needed. |
+| What happens under field extension? | [Field budget](rounds/096/Budget.md), [recomputed different](rounds/097/Recompute.md), [odd-degree obstruction](rounds/098/Odd.md), [critical point](rounds/099/Critical.md), [trace recovery](rounds/100/Trace.md) | Each argument specifies what is held fixed and what is recomputed. |
+| How does this relate to other work? | [Literature](Sources.md), [published calculations and formalizations](rounds/078/Labs.md), [Schanuel comparison](rounds/095/Discrepancy.md), [Goldbach test](Goldbach.md) | These are comparisons and research questions. No announced inequality is used to prove itself. |
+
+## How to read the evidence
+
+The [topic index](Index.md) leads to individual proofs, detailed studies and checks. Directory numbers preserve the order of discovery. When an old note calls a question open, that describes the information available at that step. Cross-references in prose may retain the original notebook paths and line numbers. The linked, pinned versions identify the actual mathematical inputs.
+
+* Treat the written arguments as proposed deductions under their displayed assumptions. The upstream definitions are Brox's reconstruction. The notes make no identification with unpublished work.
+* A review file is an internal mathematical check. No entry here promotes a master-plan criterion. In particular, the uniform Hodge lower bound, the independent global degree inequality and P0 exit remain open.
+* The [verification guide](Verification.md) separates executable examples, Lean statements and informal arguments. The [claim records](claims.jsonl) summarize the main dependencies and gaps. [Catalog instructions](Verification.md#retrieval) explain how to recover the complete file graph locally.
+
+### Corrections to read with the original arguments
+
+* The [global sign](rounds/029/phase-review.md) needs a check at 43 as well as at 5.
+* The [ramified congruence](rounds/103/SparseRepair.md) needs an extra digit at odd primes. At two the recurrence contains both square terms. This also clarifies the rational generator in the endpoint family.
+* Use the [corrected construction at bad primes](rounds/101/Correction.md) in the polynomial transfer. The sign in the earlier local calculation was wrong. [An explicit example](rounds/101/counter.py) tests the proposed content factor.
+
+The notes are contributed under the repository's CC BY 4.0 license. External papers and software retain their own licenses.

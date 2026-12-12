@@ -1,0 +1,50 @@
+# Reproducing and searching the comparison notes
+
+Run commands from this directory in a clean checkout. The calculations are separate experiments with different hypotheses. A successful replay tests the indicated identities and examples only.
+
+## Python and arithmetic
+
+Use Python 3.12 or later with assertions enabled. The core examples use the standard library.
+
+```sh
+python3 -B catalog.py --check
+python3 -B replay.py core
+python3 -B replay.py studies
+```
+
+The core run covers the starting differential, Frobenius and degree examples, selected two-chart calculations, the reciprocal and level-one controls and the bad-prime counterexample. The studies run executes the longer individual Python checks in the studies directory. Each source specifies its loops and input data. The historical search programs in rounds are also included for inspection. They are not all part of these two commands.
+
+For the dyadic and marked calculations, first restore the [pinned upstream inputs](pins.json). Use a full clone containing the specialist and experimental branch histories. The script reads local Git objects only and writes to an ignored directory called brox. Review those sources before executing them. If a pin is missing, fetch the corresponding public branch from the upstream repository.
+
+```sh
+python3 -B prepare.py
+python3 -B replay.py dyadic
+uv run --no-project --with numpy --with sympy --with python-flint python -B replay.py marked
+```
+
+An optional argument to prepare.py selects a separate full clone. The dyadic run checks the quadratic projection criterion, computes scalar ghost images and compares plane indices. For the quadratic residue orbit at depth three and ramification index three, the normalized indices are 5/8 and 5/12. Larger examples use the filtered recursion. The marked run checks the stored quartic factors, their product, the local characters and the comparison lines. The uncorrected and corrected characters are 1 and 3 modulo four. The resulting conditional bit is one. The inputs include earlier finite tables. This does not construct an independent global class.
+
+## Lean
+
+The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
+
+```sh
+(cd formal && lake exe cache get && lake build)
+bash natural/verify.sh
+```
+
+The optional second command obtains the pinned Natural Lean source from its public repository if missing. It compiles the native declarations, checks the English companions, compares statement types and audits the axioms. See [the companion guide](natural/README.md). The separate [kernel](formal/Examples/KernelDigit.lean), [delay](formal/Examples/Delay.lean) and [recovery](formal/Examples/Recovery.lean) modules are native Lean only.
+
+For example, [MinimalLayer](formal/MinimalLayer.lean) treats the coefficient estimate, and [DyadicDegree](formal/DyadicDegree.lean) treats the inequalities after the lattice input. Neither formalizes the whole paper argument. In particular the analytic estimates and identification of arithmetic objects still require mathematical review.
+
+## Retrieval
+
+```sh
+python3 -B catalog.py '96/215'
+python3 -B catalog.py 'DyadicDegree'
+python3 -B catalog.py > comparison-index.jsonl
+```
+
+Each output line describes a file. The path is its identifier. Links are local reading references, sources are external references, and read_with points to a correction. The SHA-256 digest identifies the content. Lean records also expose declaration names where available. Follow the read_with reference before relying on the original statement. The catalog does not infer logical implication from a citation.
+
+For a mathematical query start with [claims.jsonl](claims.jsonl). Each entry gives an identifier, master-plan area, assumptions, claim, evidence paths, status and an unresolved question. The entries are a curated route into the collection. A Python computation or supporting Lean lemma never changes the proof status of an entire claim.
