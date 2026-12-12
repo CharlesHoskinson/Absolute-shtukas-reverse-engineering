@@ -1,0 +1,5 @@
+j 2 q 25 n 3 m 21 normalized log error 4.05182335
+j 4 q 625 n 91 m 237 normalized log error 0.0341235677
+j 6 q 15625 n 2841 m 6987 normalized log error 0.00661056994
+j 8 q 390625 n 47001 m 137107 normalized log error 1.26923607e-05
+j 10 q 9765625 n 988719 m 3132433 normalized log error 4.46174691e-05
