@@ -1,0 +1,19 @@
+# CP-IR67 — Mean heights and towers with sparse equations
+
+Independent all-lines experiment on `research/independent-all-bottlenecks` under [issue #20](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/issues/20), [main pin a26553bc](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/commit/a26553bc902baaeecc984869e18ca43cecc0be38). Direct inputs [IR53](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/8eafcc4e3d5ad75ef9f1d581daef5d4396bb5ce4/research/independent/55-uniform-obstruction.md), [IR60](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/d9cd78fcaefcd2ed0652d168cb38aa45c50b454f/research/independent/62-fourier-towers.md), [IR61](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/f9579a495db340679c2b220e9ff7869ce4b3e4c5/research/independent/63-small-generators.md), with the tensor conclusions of [IR58](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/3b5ce7ab0eca3781d19004a0b92bdab876ee5054/research/independent/60-residue-tensors.md). [Proof](../research/independent/69-mean-height.md) · [Verifier](../computations/CP-IR67/check_mean.py)
+
+**BN-01, BN-02, BN-09. Field estimates proved here. Diophantine transfer conditional on the IR60 inputs.** The Fourier transport now costs $U^2(E+\max_i r_i h(\theta_i))$, including for nonintegral generators. The radical construction gives a second cost $W^3(E+\max_i r_i\psi_i)$, where $\psi_i$ averages the heights of ratios of two relative conjugates. This retains the common exceptional set and the bounds on the marked determinant and every tensor plane.
+
+**Intrinsic interpretation.** The relative degree times the pair average is twice the normalized area under the projective heights of the exterior powers. The maximal such height equals the infimum of the log Mahler measure over all algebraic rescalings. A root of any integral polynomial costs at most its log Euclidean coefficient norm in the first generator term. Thus a polylogarithmic error applies, for instance, to arbitrary composita of root fields of uniformly bounded coefficient norm, even with an individual conjugate larger than three and unbounded primitive degree. The second test handles matrices built from permutations and few short shears. Totally real direct primitive presentations retain linear cost in the degree. General auxiliary presentations, independent global positivity and effectivity remain open. Independent review is pending.
+
+**Checks.** With CP-IR60 present, Python 3.12.14 and the standard library, run `python3 -B computations/CP-IR67/check_mean.py` at the repository root.
+
+```text
+1890 exterior profiles, 540 brute-force optimum comparisons
+220 nonintegral scaled trace jets
+55766 fractional-mean support tests
+```
+
+For $1\le t\le9$ use 30 signed log tables per place count from two through eight with seed 6701. Balance every column by the last row, compute each exterior height by all subsets and compare with ordered-pair differences. For at most three rows also enumerate all balanced integral shifts with the first entries in $[-5,5]$. An integral optimum exists for these integer tables by filling the integer intervals between the two middle order statistics selected by the proof. These are combinatorial inputs. No realization by number fields is assumed.
+
+For split traces use $2\le r\le9$, roots $(-1)^i(2i+1)/(2i+2)$ for $0\le i<r$, seed 6702 and orders two through six. The program expands the trace on a nonmonic product, clearing a separate denominator on each split component, then checks the Taylor coefficients exactly. For (10) test all triples of local factors of indices one through four, residue degrees one or two and discrete valuations between $-2$ and $2$ with fractional weighted mean. The arithmetic checks do not certify the external tensor comparison.

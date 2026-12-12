@@ -575,3 +575,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Integral Gaussian divided powers (IR66)
 
 - [IR66](research/independent/68-qwitt-gaussian.md) builds on IR65 and IR65a. The Gaussian specializations, cyclic divisibilities, multinomial congruences and local-to-global image formula are proved there. Digit valuations use Legendre's formula.
+
+## Mean heights and exterior powers (IR67)
+
+- [IR67](research/independent/69-mean-height.md) uses weighted Minkowski and the propagation estimates of IR53, IR58, IR60 and IR61. Its new ingredients are the fractional-ideal packing and simultaneous clearing, and the optimization formula (12). The latter uses Dirichlet's unit theorem and finiteness of the ideal class group. The coefficient-norm and root estimates use Jensen's formula, Parseval and Rouché's theorem.
