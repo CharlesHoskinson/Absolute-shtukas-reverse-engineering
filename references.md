@@ -514,3 +514,8 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 
 - [IR52](research/independent/54-field-interpolation.md) uses Minkowski's second theorem, the Brunn–Minkowski central section inequality and linear coarea, with their covolume factors displayed in §§2–3. The trace-dual convention is Serre, *Local Fields*, III §6. The determinant in (5) is a multivariate Bézoutian, here defined by telescoping differences. Its separation and the higher-jet interpolation formula are proved directly, without a resultant height bound.
 - The intended application uses the one-target obstruction and Witt jet conventions of the [Vojta preprint in the IR51 source manifest](checkpoints/CP-IR51-december-audit.md). No theorem of that release is used in the proof of IR52.1.
+
+## Varying-field Witt transfer (IR53)
+
+- [Pinned December sources](checkpoints/CP-IR51-december-audit.md). IR53 uses the polynomial witnesses and canonical twist of [V] Appendix B and §13, the jet separation of §12 and Appendix C, [V] §5 for the four-point comparison, and the inputs from [W] and [ACH] enumerated in [CP-IR53](checkpoints/CP-IR53-uniform-obstruction.md). All conclusions using those preprints are conditional.
+- The elementary geometry of numbers step is Minkowski's convex body theorem on products of intervals and disks, together with [IR52 §2](research/independent/54-field-interpolation.md). The simulation interval uses the prime number theorem. The splitting condition on good primes for the canonical twist uses Chebotarev for a finite extension at a time.
