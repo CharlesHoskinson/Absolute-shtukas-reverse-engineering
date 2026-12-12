@@ -524,3 +524,8 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 
 - [IR54](research/independent/56-polynomial-masks.md) uses [IR53](research/independent/55-uniform-obstruction.md) and its cited inputs, the polarization and packet constructions of [W] §§5–7 and the congruent transport of [V] §4 at the [IR51 source pins](checkpoints/CP-IR51-december-audit.md). The rectangular degree, word and boundary estimates and the field presentation are proved in IR54 §§4–9.
 - The examples use the cyclotomic discriminant formula, Eisenstein's criterion over local fields, the different lower bound and its transitivity. For cyclotomic fields the bound also follows by differentiating $X^m-1$ at a primitive root and using that the different divides the derivative ideal in the maximal order.
+
+## Ramified q-Witt images and Euler evaluation (IR55)
+
+- [IR55](research/independent/57-qwitt-euler.md) and [IR55a](research/independent/57a-qwitt-smith.md) use Ferdinand Wagner, [*q-Witt vectors and q-Hodge complexes*](https://arxiv.org/abs/2410.23078), §§2.13–2.15, Lemmas 2.17 and 2.23, Corollaries 2.35 and 2.37, in the conventions of HQ1 and QL1. The tower hypotheses, comparison pins and finite checks are recorded in [CP-IR55](checkpoints/CP-IR55-qwitt-euler.md).
+- For the interpretation of the reduced derivative compare the local definition in [V] §10.1 at the [IR51 source pin](checkpoints/CP-IR51-december-audit.md). The estimate over all fields uses the local different inequality, the elementary Chebyshev bound and Stirling's formula.
