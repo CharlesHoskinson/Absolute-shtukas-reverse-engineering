@@ -555,3 +555,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Projective generators and relative normal closures (IR61)
 
 - [IR61](research/independent/63-small-generators.md) uses weighted Minkowski, the different and Artin conductor formulas in J.-P. Serre, *Local Fields*, Chapters III, IV and VI, and the elementary structure theorem for finite characteristically simple groups. Its quantitative group bounds, radical decomposition and height calculations are given in §§2–7. The conditional degree conclusions use the same inputs as [IR60](checkpoints/CP-IR60-fourier-towers.md).
+
+## Absolute slopes of the marked trace dual (IR62)
+
+- [IR62](research/independent/64-qwitt-slopes.md) and [IR62a](research/independent/64a-qwitt-simultaneous.md) use the local q-Witt and trace inputs of IR55–56, the cyclotomic discriminant formula, the product formula, Northcott finiteness, Mertens' estimates for primes and the prime number theorem. The Euclidean lattice bound is proved by Blichfeldt's packing argument in IR62 §4. The integral splitting criterion and both index filtrations are proved in these notes.
