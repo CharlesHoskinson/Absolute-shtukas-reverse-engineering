@@ -571,3 +571,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Homogeneous q-Witt lifts of moving planes (IR65)
 
 - [The lift](research/independent/67-qwitt-planes.md) uses HQ1, QL1–5, IR55–56, the residue lattices of IR58, weighted Minkowski as in IR61 and IR62–64. [The divided-power calculation](research/independent/67a-qwitt-divided.md) uses the ordinary symmetric algebra over the integer lattice with its usual factorial denominators. Both notes specify their conductor, metric and normalization conventions.
+
+## Integral Gaussian divided powers (IR66)
+
+- [IR66](research/independent/68-qwitt-gaussian.md) builds on IR65 and IR65a. The Gaussian specializations, cyclic divisibilities, multinomial congruences and local-to-global image formula are proved there. Digit valuations use Legendre's formula.
