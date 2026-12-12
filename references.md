@@ -551,3 +551,7 @@ OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d70
 ## Fourier interpolation and towers (IR60)
 
 - [IR60](research/independent/62-fourier-towers.md) uses the geometric, comparison and packet inputs at the exact source pins of [CP-IR53](checkpoints/CP-IR53-uniform-obstruction.md) and [CP-IR54](checkpoints/CP-IR54-polynomial-masks.md), together with the integer lattice bounds of [IR52](research/independent/54-field-interpolation.md). The formulas for multiplicative Hermite interpolation and the horizontal curve inside a unitriangular block are proved in §§3–4. The field enlargements use the classical different bound by the derivative of an integral generator, as in Serre, *Local Fields*, III.
+
+## Projective generators and relative normal closures (IR61)
+
+- [IR61](research/independent/63-small-generators.md) uses weighted Minkowski, the different and Artin conductor formulas in J.-P. Serre, *Local Fields*, Chapters III, IV and VI, and the elementary structure theorem for finite characteristically simple groups. Its quantitative group bounds, radical decomposition and height calculations are given in §§2–7. The conditional degree conclusions use the same inputs as [IR60](checkpoints/CP-IR60-fourier-towers.md).
