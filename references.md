@@ -509,3 +509,8 @@ References are not a priority certification. A citation may identify a **direct 
 ## December proof audit (IR51)
 
 OpenAI’s [12 December 2026 release](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026), including the manuscripts on abc, Vojta, Zilber–Pink and ERH. See the [complete pinned source manifest](checkpoints/CP-IR51-december-audit.md) for all four manuscripts and their principal companions, with direct links and SHA-256 values. The [comparative audit](research/independent/53-december-audit.md) treats the new proofs as external inputs under examination. The tensor consequence uses Éric Gaudron and Gaël Rémond, *Minima, pentes et algèbre tensorielle*, Corollary 1.4(2). The descent uses Richard Pink, *Arithmetical compactification of mixed Shimura varieties*, §11.
+
+## Integral field interpolation (IR52)
+
+- [IR52](research/independent/54-field-interpolation.md) uses Minkowski's second theorem, the Brunn–Minkowski central section inequality and linear coarea, with their covolume factors displayed in §§2–3. The trace-dual convention is Serre, *Local Fields*, III §6. The determinant in (5) is a multivariate Bézoutian, here defined by telescoping differences. Its separation and the higher-jet interpolation formula are proved directly, without a resultant height bound.
+- The intended application uses the one-target obstruction and Witt jet conventions of the [Vojta preprint in the IR51 source manifest](checkpoints/CP-IR51-december-audit.md). No theorem of that release is used in the proof of IR52.1.
