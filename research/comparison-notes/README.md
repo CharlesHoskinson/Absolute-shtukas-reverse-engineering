@@ -12,6 +12,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 [The two-root test](rounds/140/Rectangle.md) addresses CP-S06.2. Both orders of the same two matched offsets constrain the central coordinate, even after evaluation. This excludes a simple-root matching construction from integer masks under explicit loss budgets. [Horizontal curves](rounds/141/Horizontal.md) offer another route. Their exact central differences satisfy sharp field-degree bounds when the coefficients lie in the old field.
 
+[The composed Fourier corner](rounds/142/Fourier.md) retains the leading multiplier height even after reversing the interpolation. The proof uses the counter permutation and gives a cancellation example when all nodes use the same permutation.
+
 [Fixed-prime division and Kummer fields](rounds/139/Subfields.md) extends CP-S06 §2 to nonnormal subfields and finite composita. The field bound uses the degree and different of the point field itself. Its application to heights assumes IR60.
 
 ## A proposed correction to IR79a
