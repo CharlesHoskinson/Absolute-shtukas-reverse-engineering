@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Moving rational charts](rounds/150/Moving.md) · Coefficient bounds, sporadic lifts and multiple incompatible points.
+
 [Image rigidity under coefficient variation](rounds/149/Rigidity.md) · Uniformity for bounded degree with one incompatible point and a common denominator.
 
 [Small lifts on fixed algebraic sets](rounds/053/Result.md) · [Cubic transversality](rounds/052/Result.md) · [Direct parameter check](rounds/148/Cubic.md)
