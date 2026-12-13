@@ -132,6 +132,10 @@ The groups below reflect the main question in each sequence of notes. Follow the
 - [The full dyadic degree for independent Frobenius translates](rounds/103/Orbit.md) · [Two precisions in the quadratic calculation](rounds/103/SparseRepair.md)
 - [Dyadic degree under arbitrary extension of an unramified base](rounds/104/Degree.md)
 
+## Conductor slack
+
+- [The error needed at coefficient one on the cubic family](rounds/121/Slack.md) · [Modular verification](rounds/121/slack.py)
+
 ## Fixed planes and field extensions
 
 Read [the proposed maximum](rounds/120/Maximum.md) first. Earlier bounds retain their original scope. Each check tests examples or identities under the assumptions of its note.

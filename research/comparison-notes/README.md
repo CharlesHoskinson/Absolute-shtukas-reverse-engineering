@@ -4,6 +4,10 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
 
+## What error must a Hodge size bound allow?
+
+[Two simultaneous prime powers](rounds/121/Slack.md) sharpen the cubic obstruction in S03. Even with coefficient one on the positive conductor slack, a remainder of log h plus a bounded term fails. The proposed εh remainder remains open.
+
 ## How large is the local term?
 
 Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.
