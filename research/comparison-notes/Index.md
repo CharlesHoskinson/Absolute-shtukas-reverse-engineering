@@ -1,5 +1,7 @@
 # Mathematical index
 
+[A quadratic transfer for A255](rounds/161/Transfer.md) · Explicit corrections for the moving coefficient modulo sixteen.
+
 [Why scalar transfers fail modulo sixteen](rounds/160/Mixed.md) · A single parity test covers sums with different fixed coefficients.
 
 [A265 and the modified transfer](rounds/159/Norm.md) · Hilbert reciprocity forces even valuation at five.
