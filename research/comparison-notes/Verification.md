@@ -1,5 +1,13 @@
 # Reproducing and searching the comparison notes
 
+## Cubic units and ray groups
+
+Run `bash check-units.sh` from this directory with Python 3, SymPy and PARI/GP on the path. The ray checks compare the two explicit generators with the group orders. At exponent seven over 3 the two cyclic factors at level seven have orders $3^7$ and $3^6$. The smaller order belongs to the intersection of the two kernels. The stable torsion has the larger order.
+
+The [PARI script](rounds/193/check.gp) certifies the ordinary class groups in `probe`. The separate `lowtest` at exponent 21 uses computed class data. The [subgroup argument](rounds/193/Ray.md) for that exponent uses direct ideal arithmetic and a residue modulo 79. It requires no full class group computation. Finite tests do not certify the asymptotic claims.
+
+After the [Natural Lean setup](natural/README.md), run `bash rounds/191/verify.sh` to replay the integer trace lemmas and print their axioms. The global unit argument, local indices and Hodge interpretation remain on paper.
+
 ## Interior lifts and comparison costs
 
 Run `bash check-comparisons.sh` here in the full topic branch checkout. The replay uses the two CP-IR02 helpers from [this revision](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/tree/37858588decf6b442356d11251ab4ca09700bf19/computations/CP-IR02). Tested with Python 3.12.15, SymPy 1.14.0, Z3 5.3.3 and cvc5 1.4.2. The individual scripts state the finite examples or ranges. These tests do not certify the asymptotic arguments.

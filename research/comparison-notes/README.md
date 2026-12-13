@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[A finite ray class for the cubic Hodge test](RayClass.md) asks how small the extension can be on one family. The [unit calculation](rounds/191/Unit.md) isolates the order to bound. The [ray calculation](rounds/193/Ray.md) shows how the largest cyclic factor can give the wrong answer. The discriminant estimate remains open.
+
 [Counting triples with an interior lift](SevenNinths.md) gives a proposed upper bound of $X^{7/9+o(1)}$ for the exceptional count. The [proof](rounds/185/Grid.md) uses a congruence and a real interval for the same reduced fraction. The [Lean exponent lemma](formal/GridExponent.lean) checks the choice among the resulting bounds.
 
 For issue #20, start with the [comparison at critical separation](rounds/182/Comparison.md) and the [optimal map to the transverse line](rounds/183/Marked.md). The [index](Index.md) separates the other claims and their dependencies. [Verification](Verification.md) gives replay commands. These proposals await independent review. The uniform comparison remains open.

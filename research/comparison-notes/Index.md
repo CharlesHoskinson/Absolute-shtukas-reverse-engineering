@@ -2,6 +2,18 @@
 
 ## Current review questions
 
+[The cubic test at 3](RayClass.md) · Can the unit index be bounded by the square root of the discriminant times any positive power of it?
+
+[Torsion at a fixed prime](rounds/192/Torsion.md) · Check the dyadic trace-zero lattice and the cyclotomic intersection.
+
+[The finite norm and class kernels](rounds/193/Ray.md) · Can one estimate the generator order independently of the trace exponent?
+
+[Primes in differences of powers](rounds/190/Moving.md) · What controls repeated factors above this cutoff?
+
+[Prime factors at a moving midpoint](rounds/189/Places.md) · How large can the repeated part outside those places be?
+
+[The squared equation](rounds/188/Square.md) · Can one keep the repeated-factor divisor in an independent bound?
+
 [Interior Frey lifts](SevenNinths.md) · Can one bound the size for every remaining triple?
 
 [Critical separation over number fields](rounds/182/Comparison.md) · Check the archimedean change of frame and all complementary minors.
