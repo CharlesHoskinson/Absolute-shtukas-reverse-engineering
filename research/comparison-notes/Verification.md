@@ -41,6 +41,8 @@ Run `uv run --no-project --with sympy python -B rounds/128/check.py` for [matrix
 
 Run `uv run --no-project --with sympy python -B rounds/129/check.py` for [projected offsets and threshold examples](rounds/129/check.py). [Lean](formal/OffsetSlice.lean) checks the finite line and summation bounds.
 
+Run `uv run --no-project --with sympy python -B rounds/130/check.py` for [affine concentration and reverse steps](rounds/130/check.py). [Lean](formal/ReverseMask.lean) checks double counting and the forward reset.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.

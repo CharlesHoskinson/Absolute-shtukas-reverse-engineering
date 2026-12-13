@@ -62,7 +62,7 @@ Project the initial list to Y. Each chosen translation still has a partial match
 
 ## Scope
 
-The result excludes a saving by inserting forward lists of this type, even with correlations inside them. It does not cover reversing an expansion, offsets with a nonconstant scale, words chosen using the starting mask, higher-degree moves, or matching only after evaluation. It does not prove optimality of the field error in IR77.
+The result excludes a saving by inserting forward lists of this type, even with correlations inside them. The [mixed path result](../130/Reverse.md) covers reversals with an additional left matching bound. The present proof does not cover offsets with a nonconstant scale, words chosen using the starting mask, higher-degree moves, or matching only after evaluation. It does not prove optimality of the field error in IR77.
 
 [Lean](../../formal/OffsetSlice.lean) proves the telescoping and finite summation inequalities. The [checker](check.py) tests the projected product rule, conjugation, a noncommuting pair, repeated entries and the half-mass cutoff. Neither verifies the full entropy argument.
 
