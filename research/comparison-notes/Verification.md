@@ -27,6 +27,8 @@ An optional argument to prepare.py selects a separate full clone. The dyadic run
 
 For a quick check without Git inputs, run `python3 -B rounds/120/check.py`. The [worked example](rounds/120/Maximum.md) gives 650 with `python3 -B rounds/120/maximum.py 2 5 27 11 4`. The longer planes run includes the ramified examples, the signed Artin matrix calculation and the finite flag certificates. It uses the pinned arithmetic modules. The flag argument beyond the certificates needs mathematical review.
 
+For the [cubic radical test](rounds/122/Radical.md), run `uv run --no-project --with sympy python -B rounds/122/check.py`. It checks the model, conductor factors and prime orders on finite examples. The sublinear estimate remains a conjectural input.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
