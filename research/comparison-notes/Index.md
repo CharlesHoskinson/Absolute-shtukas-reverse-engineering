@@ -124,6 +124,7 @@ The groups below reflect the main question in each sequence of notes. Follow the
 - [Why the first exterior list in IR77 needs many masks](rounds/128/Offsets.md) · [Exact examples](rounds/128/check.py) · [Linear steps](formal/LastColumn.lean)
 - [Any number of forward stages](rounds/129/Stages.md) · [Projection checks](rounds/129/check.py) · [Line counts](formal/OffsetSlice.lean)
 - [Changes of direction and S04](rounds/130/Reverse.md) · [Affine action checks](rounds/130/check.py) · [Double count](formal/ReverseMask.lean)
+- [Mixed paths without a degree cap](rounds/133/Mixed.md) · [Ordered differences](formal/OrbitDifference.lean) · [Offset counterexample](rounds/133/check.py)
 - [Forward paths without a degree cap](rounds/132/Excursions.md) · [Chain count](formal/OffsetChain.lean) · [Tests](rounds/132/check.py)
 - [When field matching is formal](rounds/131/Evaluation.md) · [Conic rank examples](rounds/131/check.py) · [Dimension bound](formal/EvaluationBox.lean)
 

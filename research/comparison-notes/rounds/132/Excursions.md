@@ -60,6 +60,8 @@ The map from N to the degree w−1 layer taking those coefficients is additive. 
 
 ## Limits
 
+[Finite differences](../133/Mixed.md) extend the result to direction changes under a smaller loss budget.
+
 For a reverse step one would need control after right substitution as well. Already with s=2 take k=I+X E₁₂ in K and x=I+E₂₃. Then π(k)=I but π(kx) differs from π(x) by X E₁₃. The quotient loses precisely information that can return under right multiplication. This is a failure of the proof technique. [The mixed-path result](../130/Reverse.md) still applies within its degree bounds.
 
 The [checker](check.py) exercises both orders of corrections, the quotient action and the chain bound. No conclusion about equality after field evaluation of arbitrary high-degree entries follows from the [small-degree injectivity test](../131/Evaluation.md).

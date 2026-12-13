@@ -49,6 +49,8 @@ Run `uv run --no-project --with sympy python -B rounds/131/check.py` for [the co
 
 Run `uv run --no-project --with sympy python -B rounds/132/check.py` for [the quotient and word identities](rounds/132/check.py). [Lean](formal/OffsetChain.lean) proves the root bound summed over chains.
 
+Run `uv run --no-project --with sympy python -B rounds/133/check.py` for [the ordered differences and offset counterexample](rounds/133/check.py). [Lean](formal/OrbitDifference.lean) checks the subproduct implication and degree drift calculation.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
