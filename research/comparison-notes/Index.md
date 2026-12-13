@@ -2,6 +2,22 @@
 
 ## Current review questions
 
+[Changing the even term](rounds/204/Cover.md) · Can the image exponent be attained?
+
+[Two depths of the cubic grid](rounds/205/Grid.md) · What arithmetic input excludes simultaneous occupancy?
+
+[Variable support](rounds/206/Support.md) · What controls repetitions above the cutoff?
+
+[Sparse orders](rounds/207/Orders.md) · Can a bound on mass replace sparsity?
+
+[Failure of sparsity](rounds/208/Forcing.md) · How large is the radical of the remaining cofactor?
+
+[Removal at one order](rounds/209/Mass.md) · Can multiplicity be removed from that lower bound?
+
+[Both signs in base three](rounds/210/Gap.md) · Can the growth be made linear in n?
+
+[Removing full powers](rounds/211/Removal.md) · Can we bound average multiplicity on the surviving primes?
+
 [One witness and the full minimum](rounds/201/Transfer.md) · Can the deficit be bounded independently?
 
 [Paired curves after the field charge](rounds/202/Pair.md) · How large can the extra repeated factor from doubling be?

@@ -1,5 +1,17 @@
 # Reproducing and searching the comparison notes
 
+## Radical estimates and their limits
+
+Use Python 3.12 with SymPy for `bash check-radicals.sh`. The repeated-prime example in [the deletion test](rounds/211/check.py) rejects an unweighted bound on the sum of the logarithms of the divisors. The proof weights each contribution by its gap. Run `python3 -B catalog.py --check` to check the evidence links.
+
+After the [Natural Lean setup](natural/README.md), run the modules in order because PrimeRemoval imports OrderGap.
+
+```sh
+for n in 204 205 206 207 208 209 210 211; do bash "rounds/$n/verify.sh" || exit 1; done
+```
+
+Lean covers the finite lemmas listed in [the claim records](claims.jsonl). The estimates using logarithmic forms and the limiting arguments require mathematical review.
+
 ## The full Hodge minimum at the cusp
 
 Run `bash check-cusps.sh` with Python 3.12, SymPy, python-flint 0.9.0 and PARI/GP. Keep Python assertions enabled. The [Pell check](rounds/200/pell.py) certifies one lift. The [odd-prime example](rounds/200/check.py) certifies the unique minimum. The [polynomial test](rounds/199/check.py) checks the reduced polynomial independently of how the lattice basis was found. Its stronger inequality still requires ruling out a sixth power. The [paired test](rounds/202/check.py) checks the field charge by modular arithmetic and explicit upper bounds.

@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[What counts for the radical?](Radical.md) explains why counting orders fails and what survives the removal of repeated prime factors. The [two-depth criterion](rounds/205/Grid.md) is an equivalence. The uniform lower bound remains open.
+
 [The full Hodge minimum at the cusp](Cusp.md) starts with a small lift. What controls its competitors? The [transfer proof](rounds/201/Transfer.md) isolates the conductor deficit. The [paired Pell curves](rounds/202/Pair.md) keep that deficit even after the fixed field charge. The uniform lower bound remains open.
 
 [A finite ray class for the cubic Hodge test](RayClass.md) asks how small the extension can be on one family. The [unit calculation](rounds/191/Unit.md) isolates the order to bound. The [ray calculation](rounds/193/Ray.md) shows how the largest cyclic factor can give the wrong answer. The discriminant estimate remains open.
