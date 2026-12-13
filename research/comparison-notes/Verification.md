@@ -55,6 +55,10 @@ Run `python3 -B rounds/134/check.py` for [the translated box and node averages](
 
 Run `python3 -B rounds/135/check.py` for [the univariate jet examples](rounds/135/check.py). [Lean](formal/PacketPivot.lean) proves the dimension bounds under the stated kernel hypotheses.
 
+Run `python3 -B rounds/136/check.py` for [the simultaneous determinant and sign examples](rounds/136/check.py). [Lean](formal/HelperSpan.lean) covers local divisibility and multiplication of separating tests.
+
+Run `python3 -B rounds/137/check.py` for [the first discarded coefficient and doubling test](rounds/137/check.py). [Lean](formal/JetCutoff.lean) checks the exact integer threshold.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.

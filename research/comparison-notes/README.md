@@ -8,6 +8,10 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
 
+## A proposed correction to IR79a
+
+[The jet cutoff in §4](rounds/137/Cutoff.md) needs a factor of two in the numerical hypothesis for the printed argument. Doubling A at fixed ω supplies the required order while preserving the earlier tests.
+
 ## Can the field cost in IR77 be reduced?
 
 [The last column](rounds/128/Offsets.md) forces a lower bound on the starting list even if entries are correlated or repeated. With scalar offsets and affine moves, changing the word alone cannot reduce the exponent of the number of variables. The [IR78 correction](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/5dc7ad00d2122a9989ff25a9ff1aa8873395c042/checkpoints/CP-IR78-single-point.md) deals separately with probe construction.
@@ -17,6 +21,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 [High-degree excursions](rounds/132/Excursions.md) allow arbitrary polynomial degrees in forward paths. [Mixed paths](rounds/133/Mixed.md) also permit direction changes by taking finite differences on the quotient. Both bounds assume an outside start, conditional independence in the terminal box and explicit loss bounds. Leaving some moves unmatched can invalidate the bound for purely variable offsets. [Changing the origin](rounds/134/Origin.md) allows all nonzero polynomial offsets when every nonzero move has a formal matching.
 
 [When packet leakage forces matches](rounds/135/Pivots.md) gives a converse for rows with polynomial separators. For dense transports, the Hermite block defeats an unrestricted converse. A rank bound across distinct labels still follows from the shared packet estimate.
+
+[Recovering the central shift](rounds/136/Readout.md) uses simultaneous congruences to bound the degree and number of independent monomials needed by a common rational formula. The prime count concerns shifts that actually differ. The packet decoder is allowed other inputs.
 
 ## What error must a Hodge size bound allow?
 

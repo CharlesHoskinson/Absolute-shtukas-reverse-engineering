@@ -124,6 +124,8 @@ The groups below reflect the main question in each sequence of notes. Follow the
 - [Why the first exterior list in IR77 needs many masks](rounds/128/Offsets.md) · [Exact examples](rounds/128/check.py) · [Linear steps](formal/LastColumn.lean)
 - [Any number of forward stages](rounds/129/Stages.md) · [Projection checks](rounds/129/check.py) · [Line counts](formal/OffsetSlice.lean)
 - [Changes of direction and S04](rounds/130/Reverse.md) · [Affine action checks](rounds/130/check.py) · [Double count](formal/ReverseMask.lean)
+- [IR79a jet cutoff correction](rounds/137/Cutoff.md) · [Exact threshold](formal/JetCutoff.lean) · [Examples](rounds/137/check.py)
+- [Height cost of rational shift recovery](rounds/136/Readout.md) · [Local determinant](formal/HelperSpan.lean) · [Examples](rounds/136/check.py)
 - [Actual packet leakage and rank across labels](rounds/135/Pivots.md) · [Dimension bounds](formal/PacketPivot.lean) · [Examples](rounds/135/check.py)
 - [Arbitrary nonzero polynomial offsets at every move](rounds/134/Origin.md) · [Node conditioning](rounds/134/check.py)
 - [Mixed paths without a degree cap](rounds/133/Mixed.md) · [Ordered differences](formal/OrbitDifference.lean) · [Offset counterexample](rounds/133/check.py)
