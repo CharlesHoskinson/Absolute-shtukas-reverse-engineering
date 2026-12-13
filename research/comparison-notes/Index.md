@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Normalizing the strict primitive](rounds/163/Correction.md) · A modulo-four formula and a cyclic quartic correction.
+
 [Strict contraction over the quadratic field](rounds/162/Contraction.md) · The two global tests for existence of a scalar primitive.
 
 [A quadratic transfer for A255](rounds/161/Transfer.md) · Explicit corrections for the moving coefficient modulo sixteen.
