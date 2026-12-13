@@ -16,6 +16,8 @@ The [odd-prime construction](rounds/123/Odd.md) gives a necessary radical estima
 
 [Grouping high multiplicities](rounds/125/Tail.md) bounds their total contribution under the same hypothesis. Even for a fixed odd base, the repeated part below the threshold remains open, starting with multiplicity two.
 
+[Which Wieferich primes matter?](rounds/126/Window.md) For a fixed base, small orders contribute negligibly by a divisor average. Under IR44.2 one can also remove small indices. The remaining primes must satisfy both restrictions.
+
 ## How large is the local term?
 
 Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.

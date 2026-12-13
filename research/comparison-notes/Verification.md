@@ -33,6 +33,8 @@ Run `uv run --no-project --with sympy python -B rounds/124/check.py` for the [or
 
 Run `uv run --no-project --with sympy python -B rounds/125/check.py` for [simultaneous residues and real coordinates](rounds/125/check.py). The [Lean proof](formal/MultiplicityTail.lean) covers Euclidean division and natural weights.
 
+Run `uv run --no-project --with sympy python -B rounds/126/check.py` for [order, index and lifting tests](rounds/126/check.py). The [Lean file](formal/OrderWindow.lean) proves the finite index count and weighted cutoff.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
