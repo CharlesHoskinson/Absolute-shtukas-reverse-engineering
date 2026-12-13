@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Transfer, supported Hodge transport and matching](rounds/138/Studies.md) · Run `python3 -B replay.py boundaries` for the examples.
+
 [Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.
 
 [Worked example and P0 review](rounds/030a/Guide.md) · [Topic index](Index.md) · [Claims](claims.jsonl) · [Verification](Verification.md)

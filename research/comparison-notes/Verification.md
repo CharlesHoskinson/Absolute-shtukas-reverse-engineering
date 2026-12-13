@@ -6,6 +6,8 @@ Run commands from this directory in a clean checkout. The calculations are separ
 
 ## Python and arithmetic
 
+Run `python3 -B replay.py boundaries` to reproduce the [transfer, matching and Hodge examples](rounds/138/Studies.md). No external inputs are needed.
+
 Use Python 3.12 or later with assertions enabled. The core examples use the standard library.
 
 ```sh
