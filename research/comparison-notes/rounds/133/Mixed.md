@@ -63,7 +63,7 @@ Taking the coefficients of degree w−1 on step w is additive on N, since cross 
 
 All the same conclusions hold for matches in the truncated ring obtained by discarding monomials of total degree ≥s. This is a ring quotient, and π, the layer of degree w−1, and every terminal low coefficient are unchanged. A required offset still generates a free rational line because its simple entry has nonzero constant term. Thus every matching-chain argument works directly in the quotient. Equality after evaluation at a field point alone need not imply this truncated equality.
 
-The condition b(0)≠0 matters. Take s=u=1, so group multiplication is addition, and m≥25. Consider the two forward transitions
+The condition b(0)≠0 matters when some moves are exempt. [A change of origin](../134/Origin.md) handles arbitrary nonzero offsets when every nonzero move is matched formally. Take s=u=1, so group multiplication is addition, and m≥25. Consider the two forward transitions
 
     {0}   →   {jX : 0≤j<m}   →   {a+kX : a∈{0,1}, 0≤k<24m}
 

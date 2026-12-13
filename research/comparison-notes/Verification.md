@@ -51,6 +51,8 @@ Run `uv run --no-project --with sympy python -B rounds/132/check.py` for [the qu
 
 Run `uv run --no-project --with sympy python -B rounds/133/check.py` for [the ordered differences and offset counterexample](rounds/133/check.py). [Lean](formal/OrbitDifference.lean) checks the subproduct implication and degree drift calculation.
 
+Run `python3 -B rounds/134/check.py` for [the translated box and node averages](rounds/134/check.py).
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
