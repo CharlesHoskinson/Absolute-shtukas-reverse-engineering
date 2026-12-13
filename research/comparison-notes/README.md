@@ -1,5 +1,9 @@
 # Arithmetic comparison notes
 
+[A265 and the modified transfer](rounds/159/Norm.md) · Hilbert reciprocity forces even valuation at five.
+
+[Moving odd offsets](rounds/159/Shifts.md) · A conductor test at the midpoint.
+
 Chebyshev charts · [Exterior intervals](rounds/156/Exterior.md) and [the oscillating interval](rounds/158/Frame.md). The corrected affine frame gives simple crossings in every degree for rational marks.
 
 [Testing for double zeros](rounds/155/Slopes.md) · Two totally ramified boundary fibers force simple crossings in every degree.

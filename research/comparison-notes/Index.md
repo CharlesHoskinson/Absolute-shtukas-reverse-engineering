@@ -1,5 +1,9 @@
 # Mathematical index
 
+[A265 and the modified transfer](rounds/159/Norm.md) · Hilbert reciprocity forces even valuation at five.
+
+[Moving odd offsets](rounds/159/Shifts.md) · A conductor test at the midpoint.
+
 [Simple crossings on rationally marked Chebyshev charts](rounds/158/Frame.md) · Corrected affine frame and all-degree exclusion.
 
 [Exterior crossings on Chebyshev charts](rounds/156/Exterior.md) · Analytic end estimates and an interval certificate.
