@@ -29,21 +29,3 @@ def cover(i,j,level):
 
 cover(1,50,0)
 print('Certified C > tanh(x) and either positive derivative or C + x C′ > 1 on [1/10,5].')
-
-def compare(i,j,level):
-    assert level < 30
-    a,b = (arb(n)/(10*2**level) for n in (i,j))
-    v = a.union(b)
-    def ratio(k):
-        l,r = endpoint(k*i,level+1),endpoint(k*j,level+1)
-        return l[0].union(r[0])/l[4].union(r[4])
-    R = v.sinh()/(v.cosh()-arb(1)/2)
-    if ratio(3)>R and ratio(6)<R:
-        return
-    compare(2*i,i+j,level+1)
-    compare(i+j,2*j,level+1)
-
-compare(13,20,0)
-assert (arb(13)/10).cosh()<2 and arb(2).cosh()>arb(7)/2
-assert (arb(3)/2*arb(2).log()).tanh()**2 > arb(1)/2
-print('Certified C(3v/2) > R(v) > C(3v) on [13/10,2].')

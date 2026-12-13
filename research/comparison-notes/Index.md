@@ -1,6 +1,6 @@
 # Mathematical index
 
-[Double crossings are sparse in degree](rounds/157/Phase.md) · Curvature, integer points and a certified phase test.
+[Simple crossings on rationally marked Chebyshev charts](rounds/158/Frame.md) · Corrected affine frame and all-degree exclusion.
 
 [Exterior crossings on Chebyshev charts](rounds/156/Exterior.md) · Analytic end estimates and an interval certificate.
 

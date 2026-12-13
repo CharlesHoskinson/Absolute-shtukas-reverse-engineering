@@ -36,17 +36,29 @@ Indeed each of the two finite fibers consists of one point, and the leading term
 $$
  \frac{T}{1-T}=(-1)^{d+1}\left(\frac{Z}{1-Z}\right)^d.
 $$
-The same vertex permutation acts on shape and lift. Up to reciprocals, the transformed odds are $t/(1-t),-t,-(1-t)$ and likewise for the original lift $z$. On the interior this leaves exactly the following possible equations.
+## Returning to the physical coordinates
 
-* $t/(1-t)=(z/(1-z))^d$ for odd $d$.
-* $t=z^d$ or $1-t=(1-z)^d$ in either parity.
+**Correction.** The earlier version substituted $z$ for $t$ in a fractional-linear shape transformation. For a permutation $(a,b,c)$ of $(0,t,1)$ the actual pair is
+$$
+ T=(b-a)/(c-a),\qquad Z=(z-a)/(c-a).
+$$
+This is the [common affine frame](../052/Result.md). Complementing both transformed coordinates preserves the odds equation. Reflecting the physical pair preserves the crossing order. Thus the [six permutations](../158/check.py) reduce to two cases. There is no interior ramification by the two totally ramified fibers.
 
-There is no interior ramification since the two totally ramified fibers exhaust the ramification budget.
+For $T=t,Z=z$ we must have odd $d$. In $y=\log(t/(1-t))$ the function $\log(f/(1-f))-y/d$ is strictly convex for $y<0$ by the first slope. It vanishes at zero with derivative $f'(1/2)-1/d>0$. As $y\to-\infty$ it tends to positive infinity since $f(t)\asymp1/\log(1/t)$ by [the cusp estimate](../051/Spacing.md). Hence it has exactly one negative zero and that crossing is simple. Reflection gives the positive one.
 
-## Counting the crossings
+For $T=t/(t-1), Z=(z-t)/(1-t)$ the test becomes
+$$
+ -t=(-1)^{d+1} A^d,\qquad A=(f-t)/(1-f).
+$$
+If $f\le t$ then $|A|<t$, which is impossible. Otherwise $t<1/2$ and $d$ is even. On $[1/32,1/2]$ the [interval check](../158/check.py) gives $f<\sqrt t$, equivalently $A<\sqrt t$. A crossing requires $A=t^{1/d}\ge\sqrt t$.
 
-For the first equation put $y=\log(t/(1-t))$. The function $\log(f/(1-f))-y/d$ is strictly convex for $y<0$ by the first slope. It vanishes at zero with derivative $f'(1/2)-1/d>0$. As $y\to-\infty$ it tends to positive infinity since $f(t)\asymp1/\log(1/t)$ by [the cusp estimate](../051/Spacing.md). Hence it has exactly one negative zero and that crossing is simple. Reflection gives the positive one.
-
-For $t=z^d$ use $\log f-(\log t)/d$, strictly convex in $\log t$ on the left half by the second slope. It tends to positive infinity at zero shape and is negative at the midpoint. It has exactly one crossing, necessarily simple. On the right half $f<t<t^{1/d}$. Reflection treats the last equation.
-
-The logarithms have nonzero derivative in the lift coordinate at every crossing. Thus these tests preserve the order of the physical discrepancy. They exclude a double zero in this class and do not decide whether the conductor has the required radical growth even at a simple zero.
+For $t<1/32$ write $s=-\log t>3$. As in the [integral estimate](../156/Exterior.md), $K(1-t)>\log(4/\sqrt t)$. Hence
+$$
+ f<t+1/(s+2.7)<1/(s+1).
+$$
+Indeed $e^{-s}(s+1)(s+2.7)$ decreases from less than $1.7$ at three. Thus $A<f/(1-f)<1/s<1/e$. At a crossing $1/d=-\log(A)/s>1/s$. But
+$$
+ \frac{tA'}{A}=\frac{f^2+w^2-t}{2(f-t)(1-f)}
+ <\frac f{1-f}<\frac1s
+$$
+by $w<f$ and $2f<1$. This gives transversality. The odds equation has nonzero derivative in the lift coordinate at every crossing, so it preserves the zero order.
