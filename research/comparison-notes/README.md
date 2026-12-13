@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Chebyshev charts](rounds/156/Exterior.md) · Excluding double zeros on the two exterior intervals for rational marks.
+
 [Testing for double zeros](rounds/155/Slopes.md) · Two totally ramified boundary fibers force simple crossings in every degree.
 
 [From one seed to a family](rounds/154/Realization.md) · A way to test coefficient one on rational curves with a single incompatible point.
