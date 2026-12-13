@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Worked example and P0 review](rounds/030a/Guide.md) · [Topic index](Index.md) · [Claims](claims.jsonl) · [Verification](Verification.md)
+
 Can a nonzero comparison carry the arithmetic relation through Frobenius and still have small norm at every place? This collection examines where the cost enters. It accompanies [the level-one lemma](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/pull/22) and the [CP-082 questions](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/issues/20).
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.

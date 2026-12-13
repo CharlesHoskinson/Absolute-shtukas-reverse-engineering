@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Integral kernel, lift precision, degree and P0 review](rounds/030a/Guide.md)
+
 [Reader guide](README.md) · [Verification](Verification.md) · [Claim records](claims.jsonl)
 
 The groups below reflect the main question in each sequence of notes. Follow the correction notices before using earlier proofs.
