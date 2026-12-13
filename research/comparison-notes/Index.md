@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Six local words for the quadratic contribution](rounds/165/Words.md) · The correction at seventeen and the remaining binary sum.
+
 [The three remaining carries](rounds/164/Signs.md) · Marked real and ternary signs give one formula modulo sixteen.
 
 [Normalizing the strict primitive](rounds/163/Correction.md) · A modulo-four formula and a cyclic quartic correction.
