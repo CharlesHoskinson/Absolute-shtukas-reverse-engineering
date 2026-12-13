@@ -6,6 +6,7 @@ import sys
 
 root = Path(__file__).resolve().parent
 groups = {
+    'planes': [f'rounds/{i}/check.py' for i in range(105,121)],
     'core': ['differentials/check.py','frobenius/check.py','degree/check.py',
              'rounds/065/check.py','rounds/068/check.py','rounds/073/test.py',
              'rounds/091/check.py','rounds/093/check.py','rounds/094/check.py',
@@ -19,6 +20,9 @@ for name in sys.argv[1:] or ['core']:
         raise SystemExit('Choose from '+', '.join(groups))
     for file in groups[name]:
         env = os.environ.copy()
+        if name == 'planes':
+            folder = root/'brox/6259b957/computations'
+            env['PYTHONPATH'] = str(folder/'CP-IR71')
         if name == 'dyadic':
             pin = '2ab6dc6e' if '101/' in file else '6259b957'
             folder = root/'brox'/pin/'computations'

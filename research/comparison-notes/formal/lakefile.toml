@@ -1,6 +1,6 @@
 name = "Shtuka"
 version = "0.1.0"
-defaultTargets = ["AlgebraicBudget", "BoundaryDigit", "CMBridge", "CMExtra", "CMSeparation", "CartierJet", "CartierPacking", "ChargeMoment", "CoefficientFold", "Contact", "CoverTrace", "CriticalBoundary", "CriticalRoot", "CurveContact", "CuspBudget", "Decoder", "DepthBudget", "DescentGain", "DyadicDegree", "DyadicFrobenius", "ExtensionBudget", "ExteriorCone", "FiberCount", "FlatObstruction", "FourValues", "FrobeniusImage", "FullGrid", "GaussianGap", "GridCount", "GridMinimum", "IntervalRigidity", "JointHit", "JointPair", "JointTrace", "MarkedMoment", "MaskBox", "MinimalLayer", "MomentBasis", "NormalDerivative", "NormalOrder", "OddCompensation", "OrderDigit", "OrdinaryBarrier", "PacketOverlap", "PairedTrace", "PlaneSign", "PowerSamples", "PowerSaving", "ProgressionBudget", "ProjectionIndex", "PureDepth", "QuadraticCost", "RadicalCost", "RawCorrection", "ReciprocalCount", "RecomputedCharge", "RootBudget", "RootDepth", "SecondShadow", "SelectivePacking", "ShadowOrder", "SignedTrace", "SpacingBarrier", "SparseSigns", "StrictBoundary", "ThreeDepth", "ToricTest", "TowerBarrier", "TowerPrice", "TraceBlock", "TraceDepth", "TraceExtension", "TraceSeparation", "TraceTransfer", "TraceVisibility", "TraceWindow", "TwoBlock", "UnitThreshold", "VerticalPeriod", "Examples"]
+defaultTargets = ["AlgebraicBudget", "BoundaryDigit", "CMBridge", "CMExtra", "CMSeparation", "CartierJet", "CartierPacking", "ChargeMoment", "CoefficientFold", "Contact", "CoverTrace", "CriticalBoundary", "CriticalRoot", "CurveContact", "CuspBudget", "Decoder", "DepthBudget", "DescentGain", "DyadicDegree", "DyadicDescent", "DyadicFrobenius", "DyadicWindow", "Examples", "ExtensionBudget", "ExteriorCone", "FiberCount", "FiveCut", "FixedRanks", "FlagDescent", "FlagRotation", "FlatObstruction", "FourCut", "FourOrbit", "FourValues", "FrobeniusImage", "FullGrid", "GaussianGap", "GhostVolume", "GridCount", "GridMinimum", "HarmonicArtin", "IntervalRigidity", "JointHit", "JointPair", "JointTrace", "LayerCost", "MarkedMoment", "MaskBox", "MinimalLayer", "MomentBasis", "NormalDerivative", "NormalOrder", "OddCompensation", "OrbitDescent", "OrderDigit", "OrdinaryBarrier", "PacketOverlap", "PairedTrace", "PlaneSign", "PowerSamples", "PowerSaving", "ProgressionBudget", "ProjectionIndex", "PureDepth", "QuadraticCost", "QuadraticSource", "RadicalCost", "RawCorrection", "ReciprocalCount", "RecomputedCharge", "RootBudget", "RootDepth", "SecondShadow", "SelectivePacking", "ShadowOrder", "SignedTrace", "SpacingBarrier", "SparseSigns", "StrictBoundary", "TameBudget", "ThreeDepth", "ToricTest", "TowerBarrier", "TowerPrice", "TraceBlock", "TraceDepth", "TraceExtension", "TraceSeparation", "TraceTransfer", "TraceVisibility", "TraceWindow", "TwoBlock", "UnitThreshold", "VerticalPeriod"]
 
 [[require]]
 name = "mathlib"
@@ -247,3 +247,45 @@ name = "VerticalPeriod"
 [[lean_lib]]
 name = "Examples"
 globs = ["Examples.+"]
+
+[[lean_lib]]
+name = "DyadicDescent"
+
+[[lean_lib]]
+name = "DyadicWindow"
+
+[[lean_lib]]
+name = "FiveCut"
+
+[[lean_lib]]
+name = "FixedRanks"
+
+[[lean_lib]]
+name = "FlagDescent"
+
+[[lean_lib]]
+name = "FlagRotation"
+
+[[lean_lib]]
+name = "FourCut"
+
+[[lean_lib]]
+name = "FourOrbit"
+
+[[lean_lib]]
+name = "GhostVolume"
+
+[[lean_lib]]
+name = "HarmonicArtin"
+
+[[lean_lib]]
+name = "LayerCost"
+
+[[lean_lib]]
+name = "OrbitDescent"
+
+[[lean_lib]]
+name = "QuadraticSource"
+
+[[lean_lib]]
+name = "TameBudget"
