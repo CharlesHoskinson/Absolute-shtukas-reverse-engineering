@@ -39,6 +39,8 @@ Run `uv run --no-project --with sympy python -B rounds/127/check.py` for [the po
 
 Run `uv run --no-project --with sympy python -B rounds/128/check.py` for [matrix and entropy controls](rounds/128/check.py). [Lean](formal/LastColumn.lean) checks subspace accumulation and recovery.
 
+Run `uv run --no-project --with sympy python -B rounds/129/check.py` for [projected offsets and threshold examples](rounds/129/check.py). [Lean](formal/OffsetSlice.lean) checks the finite line and summation bounds.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.

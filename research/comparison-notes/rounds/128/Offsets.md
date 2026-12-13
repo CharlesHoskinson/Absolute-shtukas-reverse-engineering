@@ -46,6 +46,8 @@ The chain rule and the fact that conditioning reduces entropy now give log M≥b
 
 ## What would change the argument?
 
+[The forward-stage extension](../129/Stages.md) treats intermediate lists with controlled missed fractions at each stage.
+
 For moves of degree at most h≥1 the same proof projects the first coordinate separately in degrees s−j. Replace u in (1) by the sum of binom(u+j−1,j) for 0≤j≤min(h,s). The j=0 term may be omitted if the prefix degree bound s−1 is retained.
 
 The formal matching assumption is essential. Matching only after evaluation in a number field can identify distinct polynomials. Other possibilities include changing the list during the word, introducing the arithmetic directions in several stages, or changing the offset scales to nonscalar polynomials. The proof does not exclude these alternatives.

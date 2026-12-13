@@ -10,6 +10,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 [The last column](rounds/128/Offsets.md) forces a lower bound on the starting list even if entries are correlated or repeated. With scalar offsets and affine moves, changing the word alone cannot reduce the exponent of the number of variables. The [IR78 correction](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/5dc7ad00d2122a9989ff25a9ff1aa8873395c042/checkpoints/CP-IR78-single-point.md) deals separately with probe construction.
 
+[Several forward stages](rounds/129/Stages.md) incur the same exponent when the expected sum of missed fractions is at most one quarter per stage and the terminal coefficients satisfy the stated independence condition. Reversals and nonscalar offsets remain open.
+
 ## What error must a Hodge size bound allow?
 
 [Two simultaneous prime powers](rounds/121/Slack.md) sharpen the cubic obstruction in S03. Even with coefficient one on the positive conductor slack, a remainder of log h plus a bounded term fails. The proposed εh remainder remains open. On the [enlarged cubic family](rounds/122/Radical.md) it would be equivalent to requiring the repeated part of 3ᵐ−1 to have logarithm o(m).

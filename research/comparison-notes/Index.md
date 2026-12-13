@@ -120,6 +120,7 @@ The groups below reflect the main question in each sequence of notes. Follow the
 ## Comparison minima, field changes and degree
 
 - [Why the first exterior list in IR77 needs many masks](rounds/128/Offsets.md) · [Exact examples](rounds/128/check.py) · [Linear steps](formal/LastColumn.lean)
+- [Any number of forward stages](rounds/129/Stages.md) · [Projection checks](rounds/129/check.py) · [Line counts](formal/OffsetSlice.lean)
 
 - [Counting large comparison costs on the reciprocal quadratic locus](rounds/091/Count.md) · [Integral point estimate for a large power block](rounds/091/Determinant.md) · [The reciprocal quadratic test contains rational abc](rounds/091/Equivalence.md) · [A mixed quadratic extension resolves the round 87 presentation test](rounds/091/Mean.md) · [A balanced comparison for the entire reciprocal quadratic locus](rounds/091/Reciprocal.md) · [The two comparison problems can have different optimal costs](rounds/091/Separation.md)
 - [A real quadratic obstruction to full primitive support](rounds/092/Barrier.md)
