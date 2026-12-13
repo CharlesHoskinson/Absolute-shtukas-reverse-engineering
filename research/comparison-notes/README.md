@@ -10,6 +10,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 The [odd-prime construction](rounds/123/Odd.md) gives a necessary radical estimate for every fixed odd base. For [powers of two](rounds/123/Even.md) the admissible lattice has a parity shift that changes the estimate.
 
+[What the surface inequality gives](rounds/124/Orders.md) goes in the other direction. Assuming IR44.2, exact powers give a bound on each prime multiplicity in aⁿ−bⁿ, uniformly in the coprime bases. The resulting radical bound still falls short of the Hodge test.
+
 ## How large is the local term?
 
 Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.

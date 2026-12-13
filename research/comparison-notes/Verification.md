@@ -29,6 +29,8 @@ For a quick check without Git inputs, run `python3 -B rounds/120/check.py`. The 
 
 For the [cubic radical test](rounds/122/Radical.md), run `uv run --no-project --with sympy python -B rounds/122/check.py`. It checks the model, conductor factors and prime orders on finite examples. The sublinear estimate remains a conjectural input.
 
+Run `uv run --no-project --with sympy python -B rounds/124/check.py` for the [order and residue calculations](rounds/124/Orders.md). The geometric input IR44.2 needs separate review.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
