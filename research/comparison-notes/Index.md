@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Simple zeros on cyclic shape maps](rounds/155/Slopes.md) · Convexity of the period function in two coordinates.
+
 [Which denominators realize small lifts?](rounds/154/Realization.md) · Matching counts near a real zero and a conductor test.
 
 [Counting the interior grid by prime multiplicity](rounds/153/Count.md) · A proposed saving below six sevenths without a curve hypothesis.
