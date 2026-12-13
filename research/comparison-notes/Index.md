@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Why scalar transfers fail modulo sixteen](rounds/160/Mixed.md) · A single parity test covers sums with different fixed coefficients.
+
 [A265 and the modified transfer](rounds/159/Norm.md) · Hilbert reciprocity forces even valuation at five.
 
 [Moving odd offsets](rounds/159/Shifts.md) · A conductor test at the midpoint.
