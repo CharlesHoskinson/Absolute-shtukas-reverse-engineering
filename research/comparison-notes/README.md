@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Interior grid count](rounds/153/Count.md) · How prime multiplicities can improve the exceptional count without assuming an equation for the lift.
+
 [Transfer, supported Hodge transport and matching](rounds/138/Studies.md) · Run `python3 -B replay.py boundaries` for the examples.
 
 [Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.

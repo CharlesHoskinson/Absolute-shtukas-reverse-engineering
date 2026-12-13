@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Counting the interior grid by prime multiplicity](rounds/153/Count.md) · A proposed saving below six sevenths without a curve hypothesis.
+
 [Moving equations in every genus](rounds/152/Positive.md) · Bounded ramification, the rank estimate and a genus-three cover.
 
 [From the defining equation to the count](rounds/151/Plane.md) · Genus zero, the projection center and missed collision vertices.
