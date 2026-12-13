@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[From one seed to a family](rounds/154/Realization.md) · A way to test coefficient one on rational curves with a single incompatible point.
+
 [Interior grid count](rounds/153/Count.md) · How prime multiplicities can improve the exceptional count without assuming an equation for the lift.
 
 [Transfer, supported Hodge transport and matching](rounds/138/Studies.md) · Run `python3 -B replay.py boundaries` for the examples.
