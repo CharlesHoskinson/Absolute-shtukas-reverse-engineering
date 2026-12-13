@@ -8,6 +8,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 [Two simultaneous prime powers](rounds/121/Slack.md) sharpen the cubic obstruction in S03. Even with coefficient one on the positive conductor slack, a remainder of log h plus a bounded term fails. The proposed εh remainder remains open. On the [enlarged cubic family](rounds/122/Radical.md) it would be equivalent to requiring the repeated part of 3ᵐ−1 to have logarithm o(m).
 
+The [odd-prime construction](rounds/123/Odd.md) gives a necessary radical estimate for every fixed odd base. For [powers of two](rounds/123/Even.md) the admissible lattice has a parity shift that changes the estimate.
+
 ## How large is the local term?
 
 Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.

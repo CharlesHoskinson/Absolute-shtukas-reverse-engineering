@@ -134,6 +134,8 @@ The groups below reflect the main question in each sequence of notes. Follow the
 
 ## Conductor slack
 
+- [Radicals for fixed odd supports](rounds/123/Odd.md) · [Translated grid for powers of two](rounds/123/Even.md) · [Check](rounds/123/check.py) · [Node arithmetic](formal/OddSupport.lean) · [Natural Lean](natural/Reading/OddSupport.lean)
+
 - [The cubic repair and base-three Wieferich primes](rounds/122/Radical.md) · [Check](rounds/122/check.py) · [Radical arithmetic](formal/CubicRadical.lean) · [Natural Lean](natural/Reading/CubicRadical.lean)
 
 - [The error needed at coefficient one on the cubic family](rounds/121/Slack.md) · [Modular verification](rounds/121/slack.py)
