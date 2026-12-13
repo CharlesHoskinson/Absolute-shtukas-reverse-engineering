@@ -1,0 +1,19 @@
+import LocalAssembly
+import Formula
+
+namespace LocalAssembly
+
+Theorem read_residual. ⟬∀ (F b t q p : ℤ) (_h : (2*q - 8*F + 2*t) % 32 = 0) (_hp : (b-2*t - 16*p) % 32 = 0),
+    (2*q - 16*p - 8*F + b) % 32 = 0⟭ is true.
+Proof. By [exact @«residual»].
+
+Theorem read_assembly. ⟬∀ (l k r u : ℤ),
+    16+24+(18-16*l)+28+16+(26-16*l)+32*k+32*r-32*u =
+    32*(4-l+k+r-u)⟭ is true.
+Proof. By [exact @«assembly»].
+
+Theorem read_shifts. ⟬∀ (a b c d e f g : ℤ) (_h : (a+c+e)%2=0) (_j : (b+d+f+g)%2=0),
+    (a+b+c+d+e+f+g)%2=0⟭ is true.
+Proof. By [exact @«shifts»].
+
+end LocalAssembly
