@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Strict contraction over the quadratic field](rounds/162/Contraction.md) · The two global tests for existence of a scalar primitive.
+
 [A quadratic transfer for A255](rounds/161/Transfer.md) · Explicit corrections for the moving coefficient modulo sixteen.
 
 [Why scalar transfers fail modulo sixteen](rounds/160/Mixed.md) · A single parity test covers sums with different fixed coefficients.
