@@ -10,7 +10,7 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
 
-[Strict contact in a fixed Frey lift family](rounds/145/Contact.md) addresses CP-H07. With one incompatible point, the order of contact at an algebraic interior zero approached by admissible parameters is strictly less than the degree of the shape map. This gives a bound for the specified lift.
+[Strict contact in a fixed Frey lift family](rounds/145/Contact.md) addresses CP-H07. With one incompatible point, the order of contact at an algebraic interior zero approached by admissible parameters is strictly less than the degree of the shape map. This gives a bound for the specified lift. [Counting small lifts](rounds/146/Real.md) extends the analysis to arbitrary real targets on fixed families.
 
 [The two-root test](rounds/140/Rectangle.md) addresses CP-S06.2. Both orders of the same two matched offsets constrain the central coordinate, even after evaluation. This excludes a simple-root matching construction from integer masks under explicit loss budgets. [Horizontal curves](rounds/141/Horizontal.md) offer another route. Their exact central differences satisfy sharp field-degree bounds when the coefficients lie in the old field.
 
