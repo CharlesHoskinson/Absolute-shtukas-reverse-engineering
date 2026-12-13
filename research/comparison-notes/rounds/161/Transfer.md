@@ -6,7 +6,7 @@ Use the basis, roots and action of [IR2a](https://github.com/JoseBrox/Absolute-s
 $$
  y_{16}^{\#}=\operatorname{Cor}_{K/\mathbf Q}Z+
  4e_3\kappa_4(30)+
- 8(e_1\chi_3+e_2\chi_\mu+e_3\chi_{-238}+e_4\chi_{-6020}).
+ 8(e_1\chi_3+e_2\chi_{30\mu}+e_3\chi_{-238}+e_4\chi_{-6020}).
 \tag{1}
 $$
 Here $4e_3$ defines an equivariant coefficient modulo sixteen by IR2.2. Use A255's fourth root of 30. This identity does not decide the integral boundary.
@@ -82,6 +82,6 @@ The sum $s_1+s_3$ equals $J$ for $A=1$ and $m-J$ otherwise modulo four. The tota
 $$
  2(U_0+U_1+B)=2m^2-m+S_8+J\pmod4.
 $$
-By IR16.12 and IR16.15 the right side is $(Y_2^*+4J)/4\bmod4$. Thus the second coordinate differs by $8B$. The zeroth and first coordinates are $0,-4J$ as required. Adding the A255 corrections gives (1).
+By IR16.5, IR16.12 and IR16.15 the right side is $(Y_2^*+4J)/4+2\chi_{30}\bmod4$. In fact the $-4Y_3^*$ term in IR16.15 contributes $-16\kappa_4(30)$ beyond $-4m$. Thus the second coordinate differs by $8(B+\chi_{30})$. See the [projection calculation and local test](../166/Rational.md). The zeroth and first coordinates are $0,-4J$ as required. Adding the A255 corrections gives (1).
 
 [Replay](check.py) with Python 3. It propagates the pinned generator phases by IR16's laws, checks (2) and verifies the coordinate reductions for both possible $J$ values. The [Lean lemmas](../../formal/QuadraticLift.lean) cover the polynomial sign identities and the binary defect cancellation. The norm-pair construction and comparison with the marked inputs still require independent review.

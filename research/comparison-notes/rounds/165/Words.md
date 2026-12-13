@@ -11,9 +11,9 @@ $$
 Replace $\kappa(1+r)$ by $\kappa(y)=\kappa(1+r)+2\kappa(T)$ in the quadratic cocycle, keeping its binary correction $w$ fixed. Call the result $Z'$. In the two embeddings the coefficient rows differ by $-4(e_1+e_2)$ and $N(T)=5^{-20}$. The conjugate of $T$ has squareclass $1-a^2\lambda=119/129$. Thus the change after transfer is $8(e_3\chi_5+(e_1+e_2)\chi_{119/129})$. The class to pair is
 $$
  \operatorname{Cor}Z'+4e_3\kappa_4(30)+
- 8(e_1\chi_{119/43}+e_2\chi_{15}+e_3\chi_{-1190}+e_4\chi_{-6020}).
+ 8(e_1\chi_{119/43}+e_2\chi_2+e_3\chi_{-1190}+e_4\chi_{-6020}).
 $$
-In particular the rational terms must be evaluated with these new arguments.
+The [second argument](../166/Rational.md) uses $30\mu(119/129)=2(119/43)^2$.
 
 ## Keep the high bit
 

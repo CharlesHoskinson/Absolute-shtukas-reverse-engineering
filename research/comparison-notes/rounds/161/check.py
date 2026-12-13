@@ -50,7 +50,10 @@ def test(g,ell,m,j,S):
         R=(B+j*(B^j))%2 # omit the common -6020 term
         assert (R+neg(J)+neg(m-J)-m//2-B)%2==0
         assert (4*m+8*(R+neg(J)+neg(m-J))+4*m*m)%16==0
-        assert (6*(-4*J+8*(U+B))+4*(-4*J)+4*m-4*m*m-8*((3*m*m-m)//2+S))%32==0
+        for quartic in range(4):
+            y2=-4*J+8*(U+B+quartic)
+            y3=m+4*quartic+8*j*B
+            assert (6*y2-16*J+4*y3-4*m*m-8*((3*m*m-m)//2+S))%32==0
 
 def check():
     gens=[(1,0,2,1),(15,0,0,1),(5,0,0,1),(1,0,0,5),(1,2,0,1)]
