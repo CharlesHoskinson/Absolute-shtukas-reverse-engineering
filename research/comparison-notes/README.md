@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[The full Hodge minimum at the cusp](Cusp.md) starts with a small lift. What controls its competitors? The [transfer proof](rounds/201/Transfer.md) isolates the conductor deficit. The [paired Pell curves](rounds/202/Pair.md) keep that deficit even after the fixed field charge. The uniform lower bound remains open.
+
 [A finite ray class for the cubic Hodge test](RayClass.md) asks how small the extension can be on one family. The [unit calculation](rounds/191/Unit.md) isolates the order to bound. The [ray calculation](rounds/193/Ray.md) shows how the largest cyclic factor can give the wrong answer. The discriminant estimate remains open.
 
 [Counting triples with an interior lift](SevenNinths.md) gives a proposed upper bound of $X^{7/9+o(1)}$ for the exceptional count. The [proof](rounds/185/Grid.md) uses a congruence and a real interval for the same reduced fraction. The [Lean exponent lemma](formal/GridExponent.lean) checks the choice among the resulting bounds.

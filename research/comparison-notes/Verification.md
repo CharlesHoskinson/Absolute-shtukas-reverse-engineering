@@ -1,5 +1,17 @@
 # Reproducing and searching the comparison notes
 
+## The full Hodge minimum at the cusp
+
+Run `bash check-cusps.sh` with Python 3.12, SymPy, python-flint 0.9.0 and PARI/GP. Keep Python assertions enabled. The [Pell check](rounds/200/pell.py) certifies one lift. The [odd-prime example](rounds/200/check.py) certifies the unique minimum. The [polynomial test](rounds/199/check.py) checks the reduced polynomial independently of how the lattice basis was found. Its stronger inequality still requires ruling out a sixth power. The [paired test](rounds/202/check.py) checks the field charge by modular arithmetic and explicit upper bounds.
+
+After the [Natural Lean setup](natural/README.md), run
+
+```sh
+for n in 195 200 201 202; do bash "rounds/$n/verify.sh" || exit 1; done
+```
+
+The formal checks cover local integer and rounding lemmas. The logarithm estimates, infinite constructions and global comparison require mathematical review. For the scope of each argument, see [the claim records](claims.jsonl).
+
 ## Cubic units and ray groups
 
 Run `bash check-units.sh` from this directory with Python 3, SymPy and PARI/GP on the path. The ray checks compare the two explicit generators with the group orders. At exponent seven over 3 the two cyclic factors at level seven have orders $3^7$ and $3^6$. The smaller order belongs to the intersection of the two kernels. The stable torsion has the larger order.

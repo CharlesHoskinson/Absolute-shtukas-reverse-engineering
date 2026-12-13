@@ -2,6 +2,24 @@
 
 ## Current review questions
 
+[One witness and the full minimum](rounds/201/Transfer.md) · Can the deficit be bounded independently?
+
+[Paired curves after the field charge](rounds/202/Pair.md) · How large can the extra repeated factor from doubling be?
+
+[A third denominator](rounds/200/Square.md) · Is there an unconditional lower bound for every competitor on this family?
+
+[Failure of half multiplicity](rounds/200/Depth.md) · Which residue conditions beyond the grid survive at the minimizing lift?
+
+[A polynomial test for competitors](rounds/199/Polynomial.md) · What excludes the large divisor or a genuine root?
+
+[Prime powers on a translated progression](rounds/198/Selection.md) · Can the large primes be controlled?
+
+[A varying rational factor](rounds/197/Cusp.md) · What can replace that denominator cutoff?
+
+[Odd multiplicity in the base-three test](rounds/196/Orders.md) · Can one obtain a bound linear in the exponent for its logarithm?
+
+[Signed factors and discriminants](rounds/195/Blocks.md) · Can the logarithmic discriminant be bounded at the scale required by the cubic test?
+
 [The cubic test at 3](RayClass.md) · Can the unit index be bounded by the square root of the discriminant times any positive power of it?
 
 [Torsion at a fixed prime](rounds/192/Torsion.md) · Check the dyadic trace-zero lattice and the cyclotomic intersection.
