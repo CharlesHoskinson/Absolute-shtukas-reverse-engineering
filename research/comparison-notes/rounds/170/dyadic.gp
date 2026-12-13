@@ -1,0 +1,34 @@
+\\ Run with gp -fq -s 64000000. All operations are exact at the rational
+\\ center. The note bounds the error from the nome and series truncations.
+t=1002; q=t^2; lam=96/215; mu=1-lam;
+nomeTheta(z)=z*(1+z^2+z^6)^4/(1+2*z+2*z^4+2*z^9)^4;
+hits=select(z->valuation(nomeTheta(z)-lam/16,2)>=10,vector(256,k,4*k-2));
+if(hits!=[t] || valuation(lam/(16*t)-1,2)<5 || valuation(mu-1,2)<5,error("nome"));
+a=Mod(x,x^8-t); b=Mod(x,x^8+1); ii=Mod(x,x^2+1);
+val(z)=valuation(norm(z),2)/8;
+f(z)=z/(1-z)^2;
+d(z)=z*(1+z)/(1-z)^3;
+xt(z)=f(z)+sum(k=1,5,f(q^k*z)+f(q^k/z)-2*f(q^k));
+dt(z)=d(z)+sum(k=1,5,d(q^k*z)-d(q^k/z));
+x0=xt(t); slope=1/(xt(-1)-x0);
+xx(z)=slope*(xt(z)-x0);
+x4=lift(xx(ii)); y4=x4*(x4-1);
+r=xx(a^4); s=x4-1;
+chain(z,w)=(z-w)^2/z;
+second(z,w,y)=(z-y)^2/(2*z*(1+w)^2);
+p=xx(a^2); u8=chain(-p,-r); u=u8/(2*(1-r)); u16=chain(-xx(a),-r);
+v=second(u16,u,u8);
+h=lift(dt(ii)/ii)*(p^2-2*p+lam)/(2*y4*dt(a^2));
+R=2*a*h/v;
+av=[val(u8),val(u16),val(v),val(h),val(R-1),val(R+1)];
+if(av!=[9/4,17/8,9/8,0,3,1],error("A signs"));
+if(vecmin([val(r^2-lam),val(u^2+r),val(v^2-2*u*(1-r)),val(h^2-1+r)])<10,error("A chain"));
+print("A valuations ",av);
+p=xx(b^2); w8=chain(p-1,s); w=w8/(2*(1+s)); w16=chain(xx(b)-1,s);
+v=second(w16,w,w8);
+fprod=(p^2-lam)*(p^2-2*p+lam)/(4*p*(p-1)*(p-lam));
+M=v*w/((b^2+b^-2)*fprod);
+bv=[val(w8),val(w16),val(w16-w8),val(w+1),val(v),val(fprod),val(M-1),val(M+1)];
+if(bv!=[2,2,3,1,1,1/2,2,1],error("B signs"));
+if(vecmin([valuation(s^2-mu,2),val(w^2-s),val(v^2-2*w*(1+s)),val(M^2-w)])<10,error("B chain"));
+print("B valuations ",bv);

@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Cancellation of the four root offsets](rounds/170/Offsets.md) · The two isogeny chains leave the global Frobenius sum.
+
 [Four Frobenius lifts and four offset bits](rounds/169/Reduction.md) · Character carry, the sign above seven and the remaining global sum.
 
 [The two rational sums](rounds/168/Norms.md) · A proposed evaluation by local norm signs. The quadratic sum remains open.
