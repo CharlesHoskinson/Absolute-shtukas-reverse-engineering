@@ -1,0 +1,6 @@
+set -euo pipefail
+cd "$(dirname "$0")/../../natural"
+python3 -B audit.py
+bash run.sh -o .build/PrimeCost.olean ../formal/PrimeCost.lean --root=../formal
+bash run.sh .build/audit/PrimeCost.lean
+bash run.sh ../rounds/209/Print.lean
