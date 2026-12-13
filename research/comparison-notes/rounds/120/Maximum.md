@@ -29,4 +29,4 @@ Indeed, [descent](../118/Descent.md) reduces rotation existence to degree five b
 
 Check the double-descent branch and the surviving order in [Five](Five.md), then the high-space argument in [Flags](../117/Flags.md) and the transfer of pole bounds in [Reflection](../116/Reflection.md). [Lean](../../formal/FiveCut.lean) verifies numerical parts of the last cut. The general flag and lattice arguments are written proofs. [The replay](check.py) tests finite examples.
 
-[Squarefree levels](../113/FixedRanks.md) also treat ramified places at depth one. Higher ramified powers need separate arguments. Maximizing this local term gives no control over the height of the maximizing plane and leaves the global comparison open.
+[Squarefree levels](../113/FixedRanks.md) also treat ramified places at depth one. For ramification index at most p, see [the depth-two argument](../121/Square.md). General ramified powers remain open. Maximizing this local term gives no control over the height of the maximizing plane and leaves the global comparison open.

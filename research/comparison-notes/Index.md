@@ -153,6 +153,8 @@ Read [the proposed maximum](rounds/120/Maximum.md) first. Earlier bounds retain 
 - [Removing four-cycles from a rotation flag problem](rounds/119/Cut.md) · [Check](rounds/119/check.py)
 - [Rotation flags in degree five without a dimension cutoff](rounds/120/Five.md) · [How large can the extra index of a fixed plane be?](rounds/120/Maximum.md) · [Check](rounds/120/check.py)
 
+- [Fixed rank at ramified prime squares for 2 ≤ e ≤ p](rounds/121/Square.md) · [Check](rounds/121/check.py) · [Weighted inequality](formal/RamifiedSquare.lean) · [Natural Lean](natural/Reading/RamifiedSquare.lean)
+
 ## Further checks on the arguments
 
 These studies give conditional deductions with internal review only. Source line numbers refer to the original notes.
@@ -166,6 +168,8 @@ These studies give conditional deductions with internal review only. Source line
 - [Audit of IR72a and Fixed-Field / Constrained-Ramification Restrictions](studies/SharpField/SharpField.md) · [Check](studies/SharpField/SharpField.py)
 - [Line-by-Line Audit of IR72 Marked Surface, Simultaneous Height Transfer, and Restricted Comparisons without Vojta](studies/Surface/Surface.md) · [Check](studies/Surface/Surface.py)
 - [Audit of IR72b vs. Fixed Quadratic Fields and the Low-Dyadic Frey Grid](studies/QuadraticGrid/QuadraticGrid.md) · [Check](studies/QuadraticGrid/QuadraticGrid.py)
+
+- [Relative wild towers over ramified dyadic bases at depth two](studies/WildTower/WildTower.md) · [Check](studies/WildTower/WildTower.py)
 
 ## Detailed mathematical checks
 

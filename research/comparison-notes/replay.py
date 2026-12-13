@@ -6,7 +6,7 @@ import sys
 
 root = Path(__file__).resolve().parent
 groups = {
-    'planes': [f'rounds/{i}/check.py' for i in range(105,121)],
+    'planes': [f'rounds/{i}/check.py' for i in range(105,122)],
     'core': ['differentials/check.py','frobenius/check.py','degree/check.py',
              'rounds/065/check.py','rounds/068/check.py','rounds/073/test.py',
              'rounds/091/check.py','rounds/093/check.py','rounds/094/check.py',
