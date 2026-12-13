@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[The three remaining carries](rounds/164/Signs.md) · Marked real and ternary signs give one formula modulo sixteen.
+
 [Normalizing the strict primitive](rounds/163/Correction.md) · A modulo-four formula and a cyclic quartic correction.
 
 [Strict contraction over the quadratic field](rounds/162/Contraction.md) · The two global tests for existence of a scalar primitive.
