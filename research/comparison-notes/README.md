@@ -4,6 +4,12 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
 
+## How large is the local term?
+
+Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.
+
+For ramified fields see [all possible values at depth one](rounds/113/FixedRanks.md), [the determinant bound under extension](rounds/110/Volume.md) and [binary lines over a dyadic source of ramification index two](rounds/111/Quadratic.md). The [index](Index.md#fixed-planes-and-field-extensions) lists supporting arguments and tests. The [claim records](claims.jsonl) link hypotheses to evidence and open questions. Start with `fixed-unramified` or `rotation-five`.
+
 ## Three paths through the mathematics
 
 1. **Start with a scalar comparison.** [Extract an integral line map](rounds/094/Extraction.md) from a minimal active conductor. [Pull it back through a power map](rounds/094/Power.md) at cost at most log n. Then see [where rational abc enters](rounds/091/Equivalence.md) and [what a counting argument still proves](rounds/102/Progression.md).

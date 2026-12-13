@@ -14,15 +14,18 @@ python3 -B replay.py studies
 
 The core run covers the starting differential, Frobenius and degree examples, selected two-chart calculations, the reciprocal and level-one controls and the bad-prime counterexample. The studies run executes the longer individual Python checks in the studies directory. Each source specifies its loops and input data. The historical search programs in rounds are also included for inspection. They are not all part of these two commands.
 
-For the dyadic and marked calculations, first restore the [pinned upstream inputs](pins.json). Use a full clone containing the specialist and experimental branch histories. The script reads local Git objects only and writes to an ignored directory called brox. Review those sources before executing them. If a pin is missing, fetch the corresponding public branch from the upstream repository.
+For the plane, dyadic and marked calculations, first restore the [pinned upstream inputs](pins.json). Use a full clone containing the specialist and experimental branch histories. The script reads local Git objects only and writes to an ignored directory called brox. Review those sources before executing them. If a pin is missing, fetch the corresponding public branch from the upstream repository.
 
 ```sh
 python3 -B prepare.py
+python3 -B replay.py planes
 python3 -B replay.py dyadic
 uv run --no-project --with numpy --with sympy --with python-flint python -B replay.py marked
 ```
 
 An optional argument to prepare.py selects a separate full clone. The dyadic run checks the quadratic projection criterion, computes scalar ghost images and compares plane indices. For the quadratic residue orbit at depth three and ramification index three, the normalized indices are 5/8 and 5/12. Larger examples use the filtered recursion. The marked run checks the stored quartic factors, their product, the local characters and the comparison lines. The uncorrected and corrected characters are 1 and 3 modulo four. The resulting conditional bit is one. The inputs include earlier finite tables. This does not construct an independent global class.
+
+For a quick check without Git inputs, run `python3 -B rounds/120/check.py`. The [worked example](rounds/120/Maximum.md) gives 650 with `python3 -B rounds/120/maximum.py 2 5 27 11 4`. The longer planes run includes the ramified examples, the signed Artin matrix calculation and the finite flag certificates. It uses the pinned arithmetic modules. The flag argument beyond the certificates needs mathematical review.
 
 ## Lean
 

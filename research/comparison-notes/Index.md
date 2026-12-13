@@ -132,6 +132,41 @@ The groups below reflect the main question in each sequence of notes. Follow the
 - [The full dyadic degree for independent Frobenius translates](rounds/103/Orbit.md) · [Two precisions in the quadratic calculation](rounds/103/SparseRepair.md)
 - [Dyadic degree under arbitrary extension of an unramified base](rounds/104/Degree.md)
 
+## Fixed planes and field extensions
+
+Read [the proposed maximum](rounds/120/Maximum.md) first. Earlier bounds retain their original scope. Each check tests examples or identities under the assumptions of its note.
+
+- [Half the different at the first dyadic step](rounds/105/Descent.md) · [Check](rounds/105/check.py)
+- [What the second dyadic step remembers](rounds/106/Carry.md) · [Check](rounds/106/check.py)
+- [Tame descent at dyadic depth two](rounds/107/Tame.md) · [Check](rounds/107/check.py)
+- [Tame dyadic depth two in arbitrary rank](rounds/108/Shared.md) · [Check](rounds/108/check.py)
+- [A second wild range at depth two](rounds/109/Dilution.md) · [How much can the fixed-plane index drop?](rounds/109/Window.md) · [Check](rounds/109/check.py)
+- [Pairing tame components at depth three](rounds/110/Pairs.md) · [A relative determinant bound over ramified dyadic sources](rounds/110/Volume.md) · [Check](rounds/110/check.py)
+- [Binary lines at all depths over a dyadic source of ramification index two](rounds/111/Quadratic.md) · [Check](rounds/111/check.py)
+- [One nested matrix for the signed Artin test](rounds/112/Harmonic.md) · [Check](rounds/112/check.py)
+- [Fixed rank and corank at squarefree levels](rounds/113/FixedRanks.md) · [Check](rounds/113/check.py)
+- [A fixed-rank upper bound at every unramified depth](rounds/114/Balance.md) · [Check](rounds/114/check.py)
+- [The fixed-rank maximum in unramified degree four](rounds/115/Four.md) · [Check](rounds/115/check.py)
+- [An exact fixed-rank maximum in every residue degree in the range n² > f m(n−m)](rounds/116/Reflection.md) · [Check](rounds/116/check.py)
+- [Rotation flags for the intermediate ranks](rounds/117/Flags.md) · [Check](rounds/117/check.py)
+- [The remaining rotation problem reduces to degree five](rounds/118/Descent.md) · [Check](rounds/118/check.py)
+- [Removing four-cycles from a rotation flag problem](rounds/119/Cut.md) · [Check](rounds/119/check.py)
+- [Rotation flags in degree five without a dimension cutoff](rounds/120/Five.md) · [How large can the extra index of a fixed plane be?](rounds/120/Maximum.md) · [Check](rounds/120/check.py)
+
+## Further checks on the arguments
+
+These studies give conditional deductions with internal review only. Source line numbers refer to the original notes.
+
+- [Mathematical Audit of the Dyadic Scalar Filtration (`rounds/103/Orbit.md`)](studies/Orbit/Orbit.md) · [Check](studies/Orbit/Orbit.py)
+- [Audit of `rounds/104/Degree.md` for Arbitrary Rank and Overlapping Translates](studies/Overlap/Overlap.md) · [Check](studies/Overlap/Overlap.py)
+- [Two-Cycle Alternating Ghost Planes in q-Witt Orders](studies/Changing/Changing.md) · [Check](studies/Changing/Changing.py)
+- [Audit of Rounds 49–50 on IR18, Non-Identifiability, and the Smallest Missing Precision-512 Certificate](studies/MarkClass/MarkClass.md) · [Check](studies/MarkClass/MarkClass.py)
+- [Character Correction, Alternate Sign Normalizations, and A47/IR18 Target Separation on the AT-1 Fiber](studies/MarkSign/MarkSign.md) · [Check](studies/MarkSign/MarkSign.py)
+- [Uniform Progression Determinant, 2-Adic CRT, and the Exact 25/58 Barrier](studies/Progression/Progression.md) · [Check](studies/Progression/Progression.py)
+- [Audit of IR72a and Fixed-Field / Constrained-Ramification Restrictions](studies/SharpField/SharpField.md) · [Check](studies/SharpField/SharpField.py)
+- [Line-by-Line Audit of IR72 Marked Surface, Simultaneous Height Transfer, and Restricted Comparisons without Vojta](studies/Surface/Surface.md) · [Check](studies/Surface/Surface.py)
+- [Audit of IR72b vs. Fixed Quadratic Fields and the Low-Dyadic Frey Grid](studies/QuadraticGrid/QuadraticGrid.md) · [Check](studies/QuadraticGrid/QuadraticGrid.py)
+
 ## Detailed mathematical checks
 
 These studies develop special cases, counterexamples and dependency checks. The labels used inside each study apply to that argument alone.
@@ -273,3 +308,17 @@ Each pair has a native proof and a checked companion statement. The separate exa
 - [TwoBlock](formal/TwoBlock.lean) · [Natural Lean](natural/Reading/TwoBlock.lean)
 - [UnitThreshold](formal/UnitThreshold.lean) · [Natural Lean](natural/Reading/UnitThreshold.lean)
 - [VerticalPeriod](formal/VerticalPeriod.lean) · [Natural Lean](natural/Reading/VerticalPeriod.lean)
+- [DyadicDescent](formal/DyadicDescent.lean) · [Natural Lean](natural/Reading/DyadicDescent.lean)
+- [DyadicWindow](formal/DyadicWindow.lean) · [Natural Lean](natural/Reading/DyadicWindow.lean)
+- [FiveCut](formal/FiveCut.lean) · [Natural Lean](natural/Reading/FiveCut.lean)
+- [FixedRanks](formal/FixedRanks.lean) · [Natural Lean](natural/Reading/FixedRanks.lean)
+- [FlagDescent](formal/FlagDescent.lean) · [Natural Lean](natural/Reading/FlagDescent.lean)
+- [FlagRotation](formal/FlagRotation.lean) · [Natural Lean](natural/Reading/FlagRotation.lean)
+- [FourCut](formal/FourCut.lean) · [Natural Lean](natural/Reading/FourCut.lean)
+- [FourOrbit](formal/FourOrbit.lean) · [Natural Lean](natural/Reading/FourOrbit.lean)
+- [GhostVolume](formal/GhostVolume.lean) · [Natural Lean](natural/Reading/GhostVolume.lean)
+- [HarmonicArtin](formal/HarmonicArtin.lean) · [Natural Lean](natural/Reading/HarmonicArtin.lean)
+- [LayerCost](formal/LayerCost.lean) · [Natural Lean](natural/Reading/LayerCost.lean)
+- [OrbitDescent](formal/OrbitDescent.lean) · [Natural Lean](natural/Reading/OrbitDescent.lean)
+- [QuadraticSource](formal/QuadraticSource.lean) · [Natural Lean](natural/Reading/QuadraticSource.lean)
+- [TameBudget](formal/TameBudget.lean) · [Natural Lean](natural/Reading/TameBudget.lean)
