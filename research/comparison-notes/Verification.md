@@ -37,6 +37,8 @@ Run `uv run --no-project --with sympy python -B rounds/126/check.py` for [order,
 
 Run `uv run --no-project --with sympy python -B rounds/127/check.py` for [the polynomial examples](rounds/127/check.py). The [Lean proof](formal/DyadicShadow.lean) verifies the alternating quotient obstruction.
 
+Run `uv run --no-project --with sympy python -B rounds/128/check.py` for [matrix and entropy controls](rounds/128/check.py). [Lean](formal/LastColumn.lean) checks subspace accumulation and recovery.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
