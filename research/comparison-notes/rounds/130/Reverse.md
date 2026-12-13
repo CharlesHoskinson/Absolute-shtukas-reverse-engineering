@@ -55,6 +55,8 @@ In both cases the [line entropy inequality](../128/Offsets.md#why-the-dimension-
 
 ## Applicability
 
+[The degree test](../131/Evaluation.md) transfers the bound to matching over the field when evaluation is injective on the comparison polynomials.
+
 The [S04 presentation](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/63679bc25af7ac9bec56a34cf0945f17eefb551d/checkpoints/CP-S04-IR77-uniform-transport.md) distinguishes the formal list matching from inverse packet matrices. Here a reverse step uses only the partial left permutation of the original forward expansion. No assertion about integral inverses is needed. A scaled monomial offset on a pure variable move is harmless because its constant term is zero. A nonscalar offset on a move with nonzero constant term, an evaluation-only matching, or an excursion into higher polynomial degrees is outside this result. The later rectangular and ring stages are not covered.
 
 [Lean](../../formal/ReverseMask.lean) proves the finite double-count and the numerical reset. The [checker](check.py) tests the action, the need to vary the starting point, and alternating paths. The rest is a written proof pending review.

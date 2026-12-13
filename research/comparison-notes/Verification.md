@@ -43,6 +43,8 @@ Run `uv run --no-project --with sympy python -B rounds/129/check.py` for [projec
 
 Run `uv run --no-project --with sympy python -B rounds/130/check.py` for [affine concentration and reverse steps](rounds/130/check.py). [Lean](formal/ReverseMask.lean) checks double counting and the forward reset.
 
+Run `uv run --no-project --with sympy python -B rounds/131/check.py` for [the conic and digit ranks](rounds/131/check.py). [Lean](formal/EvaluationBox.lean) checks the dimension inequality for the supplied maps.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
