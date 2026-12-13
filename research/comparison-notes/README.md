@@ -12,6 +12,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 The [odd-prime construction](rounds/123/Odd.md) gives a necessary radical estimate for every fixed odd base. For [powers of two](rounds/123/Even.md) the admissible lattice has a parity shift that changes the estimate.
 
+[Polynomial rigidity](rounds/127/Rigidity.md) explains why changing the gaps can reproduce the same dyadic obstruction. The exceptional cases require a higher order of vanishing or repeated roots of the sum within the stated polynomial setup.
+
 [What the surface inequality gives](rounds/124/Orders.md) goes in the other direction. Assuming IR44.2, exact powers give a bound on each prime multiplicity in aⁿ−bⁿ, uniformly in the coprime bases. The resulting radical bound still falls short of the Hodge test.
 
 [Grouping high multiplicities](rounds/125/Tail.md) bounds their total contribution under the same hypothesis. Even for a fixed odd base, the repeated part below the threshold remains open, starting with multiplicity two.

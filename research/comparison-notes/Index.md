@@ -139,6 +139,7 @@ The groups below reflect the main question in each sequence of notes. Follow the
 - [Prime multiplicities from the surface inequality](rounds/124/Orders.md) · [Check](rounds/124/check.py) · [Label separation and counting](formal/OrderLabels.lean) · [Natural Lean](natural/Reading/OrderLabels.lean)
 - [Combined contribution of large multiplicities](rounds/125/Tail.md) · [Exact examples](rounds/125/check.py) · [Integer estimates](formal/MultiplicityTail.lean)
 - [Order and index restrictions on Wieferich primes](rounds/126/Window.md) · [Exact controls](rounds/126/check.py) · [Finite inequalities](formal/OrderWindow.lean)
+- [Rigidity at the polynomial conductor threshold](rounds/127/Rigidity.md) · [Examples](rounds/127/check.py) · [Parity](formal/DyadicShadow.lean)
 
 - [Radicals for fixed odd supports](rounds/123/Odd.md) · [Translated grid for powers of two](rounds/123/Even.md) · [Check](rounds/123/check.py) · [Node arithmetic](formal/OddSupport.lean) · [Natural Lean](natural/Reading/OddSupport.lean)
 

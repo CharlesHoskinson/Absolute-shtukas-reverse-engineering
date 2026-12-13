@@ -35,6 +35,8 @@ Run `uv run --no-project --with sympy python -B rounds/125/check.py` for [simult
 
 Run `uv run --no-project --with sympy python -B rounds/126/check.py` for [order, index and lifting tests](rounds/126/check.py). The [Lean file](formal/OrderWindow.lean) proves the finite index count and weighted cutoff.
 
+Run `uv run --no-project --with sympy python -B rounds/127/check.py` for [the polynomial examples](rounds/127/check.py). The [Lean proof](formal/DyadicShadow.lean) verifies the alternating quotient obstruction.
+
 ## Lean
 
 The [toolchain](formal/lean-toolchain) and [Mathlib revision](formal/lakefile.toml) are pinned. Use an installation of elan with Lake and Git. The first build needs the pinned dependencies.
