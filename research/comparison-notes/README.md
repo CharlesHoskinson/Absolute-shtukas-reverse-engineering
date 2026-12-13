@@ -14,6 +14,8 @@ The [odd-prime construction](rounds/123/Odd.md) gives a necessary radical estima
 
 [What the surface inequality gives](rounds/124/Orders.md) goes in the other direction. Assuming IR44.2, exact powers give a bound on each prime multiplicity in aⁿ−bⁿ, uniformly in the coprime bases. The resulting radical bound still falls short of the Hodge test.
 
+[Grouping high multiplicities](rounds/125/Tail.md) bounds their total contribution under the same hypothesis. Even for a fixed odd base, the repeated part below the threshold remains open, starting with multiplicity two.
+
 ## How large is the local term?
 
 Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.
