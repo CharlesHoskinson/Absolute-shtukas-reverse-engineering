@@ -1,5 +1,7 @@
 # Mathematical index
 
+[The two rational sums](rounds/168/Norms.md) · A proposed evaluation by local norm signs. The quadratic sum remains open.
+
 [Assembling the strict pairing](rounds/167/Assembly.md) · The local formulas and the three sums still needed for the bit.
 
 [The quartic term changes the second coordinate](rounds/166/Rational.md) · Why the adjusted argument is 2 and how the local test detects the omission.

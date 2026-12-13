@@ -1,5 +1,7 @@
 # Assembling the strict pairing modulo 64
 
+[The two rational sums](../168/Norms.md) gives a proposed evaluation of the rational part below.
+
 **Conditional on the [six-word reduction](../165/Words.md) and the [projection correction](../166/Rational.md).** The known local terms sum to a multiple of 32 for either common ramified label. We give the quotient modulo two, retaining the root choices. The unknown part separates into one quadratic sum and two rational sums. No numerical value of the pairing is claimed.
 
 ## Rational character
