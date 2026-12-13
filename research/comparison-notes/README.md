@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Four Frobenius lifts and four offset bits](rounds/169/Reduction.md) · Character carry, the sign above seven and the remaining global sum.
+
 [The two rational sums](rounds/168/Norms.md) · A proposed evaluation by local norm signs. The quadratic sum remains open.
 
 [Assembling the strict pairing](rounds/167/Assembly.md) · The local formulas and the three sums still needed for the bit.
