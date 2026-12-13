@@ -1,5 +1,27 @@
 # Mathematical index
 
+## Current review questions
+
+[Interior Frey lifts](SevenNinths.md) · Can one bound the size for every remaining triple?
+
+[Critical separation over number fields](rounds/182/Comparison.md) · Check the archimedean change of frame and all complementary minors.
+
+[The transverse projection](rounds/183/Marked.md) · Which comparison can bound that deficit independently?
+
+[Tensor and polynomial costs](rounds/184/Tensor.md) · Can an operation beyond the specified homogeneous powers improve the comparison?
+
+[Height of a primitive triple](rounds/179/Height.md) · Check the treatment of the even number of odd primes and the common choice of weights.
+
+[Denominators on Mordell curves](rounds/180/Mordell.md) · How can first-occurrence multiplicities be controlled without a predecessor?
+
+[The rank at a minimizing lift](rounds/174/Comparison.md) · Can a genuinely ramified construction recover the lost direction?
+
+[Prime assignments and integral norms](rounds/172/Differentials.md) · Can one control the real relaxation uniformly?
+
+[The missing commutator](rounds/171/Image.md) · What is the global sum after the precision lift?
+
+## Earlier arguments
+
 [Cancellation of the four root offsets](rounds/170/Offsets.md) · The two isogeny chains leave the global Frobenius sum.
 
 [Four Frobenius lifts and four offset bits](rounds/169/Reduction.md) · Character carry, the sign above seven and the remaining global sum.

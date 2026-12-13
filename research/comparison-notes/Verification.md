@@ -1,5 +1,13 @@
 # Reproducing and searching the comparison notes
 
+## Interior lifts and comparison costs
+
+Run `bash check-comparisons.sh` here in the full topic branch checkout. The replay uses the two CP-IR02 helpers from [this revision](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/tree/37858588decf6b442356d11251ab4ca09700bf19/computations/CP-IR02). Tested with Python 3.12.15, SymPy 1.14.0, Z3 5.3.3 and cvc5 1.4.2. The individual scripts state the finite examples or ranges. These tests do not certify the asymptotic arguments.
+
+For just the count run `bash rounds/185/verify.sh`. Both solvers should report `unsat` for the full exponent system and `sat` when either the joint square estimate or the interval improvements are removed. The latter witnesses live in the relaxed system. They need not come from triples.
+
+The [Natural Lean instructions](natural/README.md) cover the pinned native and companion proofs. The [seven-ninths theorem](formal/GridExponent.lean) uses a smaller set of choices than the solver test. It needs the combined square and fourth-power block only with the cubic modulus. [GridInterval](formal/GridInterval.lean) and [EdgeBlock](formal/EdgeBlock.lean) give the width, spacing and cross determinant steps. The extraction of residue classes, the support bounds, the box summation and the Hodge interpretation remain on paper. The [Steinberg lemmas](formal/SteinbergLift.lean) concern algebraic identities only.
+
 [Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.
 
 Run commands from this directory in a clean checkout. The calculations are separate experiments with different hypotheses. A successful replay tests the indicated identities and examples only.
