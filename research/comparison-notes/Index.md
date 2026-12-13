@@ -1,5 +1,7 @@
 # Mathematical index
 
+[The cubic case and a common threshold](rounds/148/Cubic.md) · Small lifts on fixed rational families.
+
 [Twice the contact order fits in the degree](rounds/147/Half.md) · A sharper estimate from the connection.
 
 [Sparse small lifts at arbitrary real targets](rounds/146/Real.md) · Contact, the dyadic obstruction and the count by height.
