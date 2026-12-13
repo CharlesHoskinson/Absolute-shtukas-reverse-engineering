@@ -8,6 +8,8 @@
 
 [Field changes with fresh auxiliary indices](rounds/143/Fresh.md) · Exact propagation and two cancellation examples.
 
+[Reusing the Fourier counter](rounds/144/Reuse.md) · Symmetry and cancellation.
+
 [Subfields of division and Kummer composita](rounds/139/Subfields.md) · A field-cost refinement of CP-S06 §2.
 
 [Transfer, supported Hodge transport and matching](rounds/138/Studies.md) · Run `python3 -B replay.py boundaries` for the examples.
