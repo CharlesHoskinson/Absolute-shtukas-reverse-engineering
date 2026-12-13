@@ -1,12 +1,8 @@
 # Mathematical index
 
-[The cubic case and a common threshold](rounds/148/Cubic.md) · Small lifts on fixed rational families.
+[Small lifts on fixed algebraic sets](rounds/053/Result.md) · [Cubic transversality](rounds/052/Result.md) · [Direct parameter check](rounds/148/Cubic.md)
 
-[Twice the contact order fits in the degree](rounds/147/Half.md) · A sharper estimate from the connection.
-
-[Sparse small lifts at arbitrary real targets](rounds/146/Real.md) · Contact, the dyadic obstruction and the count by height.
-
-[Strict contact at algebraic targets](rounds/145/Contact.md) · The one-point case of CP-H07, AHE37.
+For CP-H07 see [algebraic contact](rounds/145/Contact.md), [real targets](rounds/146/Real.md) and [the connection identity](rounds/147/Half.md).
 
 [Two-root obstruction after evaluation](rounds/140/Rectangle.md) · Conditional matching and the full-ring box.
 

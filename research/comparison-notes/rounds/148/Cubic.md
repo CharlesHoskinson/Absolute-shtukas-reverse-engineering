@@ -1,4 +1,6 @@
-# The cubic case and a common threshold for fixed families
+# A direct check of cubic transversality in the parameter coordinate
+
+This gives a second calculation of [the cubic exclusion](../052/Result.md) using rational intervals in the parameter. For the stronger count at exponent 23/52 on fixed proper algebraic sets, see [the multiplicity argument](../053/Result.md). Both arguments await independent review.
 
 **Claim.** For any fixed rational shape and lift functions $T,P$ in [AHE37](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/64cf0ca844a184b471d5ada12ae038b2b882880a/research/arithmetic-hodge-extension/22-algebraic-menu-boundary-obstruction.md) and any $\beta>1/2$, the number of distinct admissible high-dyadic parameters with
 $$

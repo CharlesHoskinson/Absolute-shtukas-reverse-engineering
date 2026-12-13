@@ -10,7 +10,7 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
 
-[The connection identity](rounds/147/Half.md) sharpens [algebraic contact](rounds/145/Contact.md) in CP-H07. With one incompatible point, twice the contact order at an algebraic interior zero approached by admissible parameters is at most the shape degree. The [cubic reduction](rounds/148/Cubic.md) extends the [count at real targets](rounds/146/Real.md) to every fixed rational family for exponents above one half. The constants depend on the family.
+[Small lifts on a fixed algebraic set](rounds/053/Result.md) gives a proposed count at exponent 23/52. The proof uses [cubic transversality](rounds/052/Result.md). A [second check](rounds/148/Cubic.md) works directly in the parameter of CP-H07. The constants depend on the set.
 
 [The two-root test](rounds/140/Rectangle.md) addresses CP-S06.2. Both orders of the same two matched offsets constrain the central coordinate, even after evaluation. This excludes a simple-root matching construction from integer masks under explicit loss budgets. [Horizontal curves](rounds/141/Horizontal.md) offer another route. Their exact central differences satisfy sharp field-degree bounds when the coefficients lie in the old field.
 
