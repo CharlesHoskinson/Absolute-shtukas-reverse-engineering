@@ -16,6 +16,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 [High-degree excursions](rounds/132/Excursions.md) allow arbitrary polynomial degrees in forward paths. [Mixed paths](rounds/133/Mixed.md) also permit direction changes by taking finite differences on the quotient. Both bounds assume an outside start, conditional independence in the terminal box and explicit loss bounds. Leaving some moves unmatched can invalidate the bound for purely variable offsets. [Changing the origin](rounds/134/Origin.md) allows all nonzero polynomial offsets when every nonzero move has a formal matching.
 
+[When packet leakage forces matches](rounds/135/Pivots.md) gives a converse for rows with polynomial separators. For dense transports, the Hermite block defeats an unrestricted converse. A rank bound across distinct labels still follows from the shared packet estimate.
+
 ## What error must a Hodge size bound allow?
 
 [Two simultaneous prime powers](rounds/121/Slack.md) sharpen the cubic obstruction in S03. Even with coefficient one on the positive conductor slack, a remainder of log h plus a bounded term fails. The proposed εh remainder remains open. On the [enlarged cubic family](rounds/122/Radical.md) it would be equivalent to requiring the repeated part of 3ᵐ−1 to have logarithm o(m).
