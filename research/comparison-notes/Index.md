@@ -1,5 +1,7 @@
 # Mathematical index
 
+[From the defining equation to the count](rounds/151/Plane.md) · Genus zero, the projection center and missed collision vertices.
+
 [Moving rational charts](rounds/150/Moving.md) · Coefficient bounds, sporadic lifts and multiple incompatible points.
 
 [Image rigidity under coefficient variation](rounds/149/Rigidity.md) · Uniformity for bounded degree with one incompatible point and a common denominator.
