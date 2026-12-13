@@ -10,6 +10,8 @@ Can a nonzero comparison carry the arithmetic relation through Frobenius and sti
 
 **The main gap is a uniform upper bound on the cost of an actual relation-sensitive map.** Reducing a minimum to level one does not bound its value. In a reciprocal quadratic family the desired uniform estimate already implies rational abc. This is why the notes also look for families that obstruct proposed maps.
 
+[Fixed-prime division and Kummer fields](rounds/139/Subfields.md) extends CP-S06 §2 to nonnormal subfields and finite composita. The field bound uses the degree and different of the point field itself. Its application to heights assumes IR60.
+
 ## A proposed correction to IR79a
 
 [The jet cutoff in §4](rounds/137/Cutoff.md) needs a factor of two in the numerical hypothesis for the printed argument. Doubling A at fixed ω supplies the required order while preserving the earlier tests.

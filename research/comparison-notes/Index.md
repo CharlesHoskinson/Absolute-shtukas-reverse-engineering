@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Subfields of division and Kummer composita](rounds/139/Subfields.md) · A field-cost refinement of CP-S06 §2.
+
 [Transfer, supported Hodge transport and matching](rounds/138/Studies.md) · Run `python3 -B replay.py boundaries` for the examples.
 
 [Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.
