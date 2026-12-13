@@ -7,6 +7,10 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 CORRECTIONS = {
+    'formal/MinimalLayer.lean': 'rounds/101/Correction.md',
+    'natural/Reading/MinimalLayer.lean': 'rounds/101/Correction.md',
+    'formal/SparseSigns.lean': 'rounds/103/SparseRepair.md',
+    'natural/Reading/SparseSigns.lean': 'rounds/103/SparseRepair.md',
     'rounds/029/Phase.md': 'rounds/029/phase-review.md',
     'rounds/093/Sparse.md': 'rounds/103/SparseRepair.md',
     'rounds/093/Amplify.md': 'rounds/103/SparseRepair.md',
@@ -38,7 +42,7 @@ def record(path):
                 sources.add(dest)
                 continue
             name = dest.partition('#')[0]
-            if not name or not Path(name).suffix:
+            if not name or (not Path(name).suffix and Path(name).name != 'lean-toolchain'):
                 continue
             target = (path.parent / name).resolve()
             ref = target.relative_to(ROOT).as_posix()

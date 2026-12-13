@@ -37,6 +37,11 @@ The optional second command obtains the pinned Natural Lean source from its publ
 
 For example, [MinimalLayer](formal/MinimalLayer.lean) treats the coefficient estimate, and [DyadicDegree](formal/DyadicDegree.lean) treats the inequalities after the lattice input. Neither formalizes the whole paper argument. In particular the analytic estimates and identification of arithmetic objects still require mathematical review.
 
+### Applying the scalar lemmas
+
+* In [MinimalLayer.transfer](formal/MinimalLayer.lean), the nonnegative input must be a lower bound for the **net** order of the multiplier. If the common valuation of the two sections is $a$, use $\operatorname{ord} H-a$. Scaling all three forms by the same factor leaves this difference unchanged. The [corrected local calculation](rounds/101/Correction.md) explains why the resultant supplies the required bound.
+* [SparseSigns.squareStep](formal/SparseSigns.lean) expands a difference of squares with one added term. Subtracting consecutive dyadic recurrence equations instead contributes $D(b_{k+1}^2-b_k^2)$. Use [DyadicFrobenius.ramifiedStep](formal/DyadicFrobenius.lean) for that induction and see the [full recurrence](rounds/103/SparseRepair.md).
+
 ## Retrieval
 
 ```sh
