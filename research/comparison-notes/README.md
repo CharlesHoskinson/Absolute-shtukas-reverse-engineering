@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[What does prime depth detect?](Depth.md) starts with a small minimum on four curves and ends with a conditional bound in strict deficit. The [doubling argument](rounds/222/Doubling.md) explains how often its hypothesis would suffice. For the different question of small lifts on a fixed algebraic set, see [the quintic calculation](rounds/217/Quintic.md).
+
 [What counts for the radical?](Radical.md) explains why counting orders fails and what survives the removal of repeated prime factors. The [two-depth criterion](rounds/205/Grid.md) is an equivalence. The uniform lower bound remains open.
 
 [The full Hodge minimum at the cusp](Cusp.md) starts with a small lift. What controls its competitors? The [transfer proof](rounds/201/Transfer.md) isolates the conductor deficit. The [paired Pell curves](rounds/202/Pair.md) keep that deficit even after the fixed field charge. The uniform lower bound remains open.

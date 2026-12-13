@@ -1,5 +1,17 @@
 # Reproducing and searching the comparison notes
 
+## Prime depth and contact
+
+Run `bash check-depth.sh` with Python 3.12, SymPy and PARI/GP (`gp`). Both quintic computations depend on the same classification. The Pell tests reuse the exact primality and interval checks in [the minimum calculation](rounds/214/check.py). Run `python3 -B catalog.py --check` to test links.
+
+After the [Natural Lean setup](natural/README.md), run
+
+```sh
+for n in 213 214 215 216 217 219 220 221; do bash "rounds/$n/verify.sh" || exit 1; done
+```
+
+The [claim records](claims.jsonl) specify the local Lean lemmas. The global reductions, interval proofs, sieves, and applications of logarithmic forms and the Subspace Theorem require independent review.
+
 ## Radical estimates and their limits
 
 Use Python 3.12 with SymPy for `bash check-radicals.sh`. The repeated-prime example in [the deletion test](rounds/211/check.py) rejects an unweighted bound on the sum of the logarithms of the divisors. The proof weights each contribution by its gap. Run `python3 -B catalog.py --check` to check the evidence links.

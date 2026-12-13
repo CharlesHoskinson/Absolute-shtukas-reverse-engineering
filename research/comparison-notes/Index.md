@@ -2,6 +2,28 @@
 
 ## Current review questions
 
+[Which precision distinguishes lifts?](rounds/212/Residues.md) · Do the actual centers force separation?
+
+[Which quotient measures the full depth?](rounds/213/Quotient.md) · Can small size force deep vanishing?
+
+[A minimum without a second digit](rounds/214/Minimum.md) · Can the same phenomenon persist along an infinite strict sequence?
+
+[The second eligible lift](rounds/215/Sieve.md) · What separates the first lift?
+
+[Three pencils through the collision vertices](rounds/216/Pencil.md) · Can contact exceed one third of the degree?
+
+[Simple quintic crossings](rounds/217/Quintic.md) · Can a rational noncentral crossing violate the one-third threshold?
+
+[Joint depth for fixed primes](rounds/218/Depth.md) · What changes for varying primes?
+
+[Varying prime support](rounds/219/Moving.md) · Can exceptional sequences be excluded in strict deficit?
+
+[A pointwise charge fails](rounds/220/Charge.md) · Which bound survives strict deficit?
+
+[Extra depth and residue order](rounds/221/Order.md) · Can the growth restriction be removed?
+
+[A jump in the repeated part](rounds/222/Doubling.md) · Can one prove the growth hypothesis?
+
 [Changing the even term](rounds/204/Cover.md) · Can the image exponent be attained?
 
 [Two depths of the cubic grid](rounds/205/Grid.md) · What arithmetic input excludes simultaneous occupancy?
