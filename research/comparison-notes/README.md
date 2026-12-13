@@ -1,5 +1,7 @@
 # Arithmetic comparison notes
 
+[Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.
+
 [Worked example and P0 review](rounds/030a/Guide.md) · [Topic index](Index.md) · [Claims](claims.jsonl) · [Verification](Verification.md)
 
 Can a nonzero comparison carry the arithmetic relation through Frobenius and still have small norm at every place? This collection examines where the cost enters. It accompanies [the level-one lemma](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/pull/22) and the [CP-082 questions](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/issues/20).

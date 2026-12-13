@@ -6,6 +6,7 @@ import sys
 
 root = Path(__file__).resolve().parent
 groups = {
+    'extensions': sorted(str(p.relative_to(root)) for p in (root/'rounds/131').glob('[A-Z]*.py')),
     'planes': [f'rounds/{i}/check.py' for i in range(105,122)],
     'core': ['rounds/123/check.py','differentials/check.py','frobenius/check.py','degree/check.py',
              'rounds/065/check.py','rounds/068/check.py','rounds/073/test.py',

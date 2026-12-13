@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.
+
 [Integral kernel, lift precision, degree and P0 review](rounds/030a/Guide.md)
 
 [Reader guide](README.md) · [Verification](Verification.md) · [Claim records](claims.jsonl)

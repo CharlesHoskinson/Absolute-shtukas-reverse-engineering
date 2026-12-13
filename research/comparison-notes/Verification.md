@@ -1,5 +1,7 @@
 # Reproducing and searching the comparison notes
 
+[Arithmetic surfaces, dyadic grids and ramification](rounds/131/Studies.md) · Run `python3 -B replay.py extensions` for the finite checks.
+
 Run commands from this directory in a clean checkout. The calculations are separate experiments with different hypotheses. A successful replay tests the indicated identities and examples only.
 
 ## Python and arithmetic
