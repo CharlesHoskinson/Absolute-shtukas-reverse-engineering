@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Double crossings are sparse in degree](rounds/157/Phase.md) · Curvature, integer points and a certified phase test.
+
 [Exterior crossings on Chebyshev charts](rounds/156/Exterior.md) · Analytic end estimates and an interval certificate.
 
 [Simple zeros on cyclic shape maps](rounds/155/Slopes.md) · Convexity of the period function in two coordinates.

@@ -1,6 +1,6 @@
 # Arithmetic comparison notes
 
-[Chebyshev charts](rounds/156/Exterior.md) · Excluding double zeros on the two exterior intervals for rational marks.
+Chebyshev charts · [Exterior intervals](rounds/156/Exterior.md) and [the oscillating interval](rounds/157/Phase.md). For a fixed rational mark, at most a bounded number of degrees per doubling can have a double crossing.
 
 [Testing for double zeros](rounds/155/Slopes.md) · Two totally ramified boundary fibers force simple crossings in every degree.
 
