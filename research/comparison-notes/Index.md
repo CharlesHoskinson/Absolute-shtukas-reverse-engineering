@@ -177,6 +177,7 @@ These studies give conditional deductions with internal review only. Source line
 - [Line-by-Line Audit of IR72 Marked Surface, Simultaneous Height Transfer, and Restricted Comparisons without Vojta](studies/Surface/Surface.md) · [Check](studies/Surface/Surface.py)
 - [Audit of IR72b vs. Fixed Quadratic Fields and the Low-Dyadic Frey Grid](studies/QuadraticGrid/QuadraticGrid.md) · [Check](studies/QuadraticGrid/QuadraticGrid.py)
 
+- [Tame extensions of ramified dyadic fields](studies/Relative/Relative.md) · [Check](studies/Relative/Relative.py)
 - [Relative wild towers over ramified dyadic bases at depth two](studies/WildTower/WildTower.md) · [Check](studies/WildTower/WildTower.py)
 
 ## Detailed mathematical checks

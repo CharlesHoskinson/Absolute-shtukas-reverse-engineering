@@ -14,7 +14,7 @@ The [odd-prime construction](rounds/123/Odd.md) gives a necessary radical estima
 
 Start with [the fixed-rank formula](rounds/120/Maximum.md). It comes with a calculator and a proposed proof over every unramified local field. The key point for review is [how the rotation is cut into cycles](rounds/120/Five.md). A fixed plane is essential to this argument. [Alternating two planes](studies/Changing/Changing.md) can break the lattice inclusions.
 
-For ramified fields see [all possible values at depth one](rounds/113/FixedRanks.md), [the proposed prime-square maximum for 2 ≤ e ≤ p](rounds/121/Square.md), [quadratic dyadic towers](studies/WildTower/WildTower.md), [the determinant bound under extension](rounds/110/Volume.md) and [binary lines over a dyadic source of ramification index two](rounds/111/Quadratic.md). The [index](Index.md#fixed-planes-and-field-extensions) lists supporting arguments and tests. The [claim records](claims.jsonl) link hypotheses to evidence and open questions. Start with `fixed-unramified` or `rotation-five`.
+For ramified fields see [all possible values at depth one](rounds/113/FixedRanks.md), [the proposed prime-square maximum for 2 ≤ e ≤ p](rounds/121/Square.md), [tame relative extensions](studies/Relative/Relative.md), [quadratic dyadic towers](studies/WildTower/WildTower.md), [the determinant bound under extension](rounds/110/Volume.md) and [binary lines over a dyadic source of ramification index two](rounds/111/Quadratic.md). The [index](Index.md#fixed-planes-and-field-extensions) lists supporting arguments and tests. The [claim records](claims.jsonl) link hypotheses to evidence and open questions. Start with `fixed-unramified` or `rotation-five`.
 
 ## Three paths through the mathematics
 
