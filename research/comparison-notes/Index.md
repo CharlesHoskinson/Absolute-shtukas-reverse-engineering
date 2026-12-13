@@ -1,5 +1,7 @@
 # Mathematical index
 
+[Image rigidity under coefficient variation](rounds/149/Rigidity.md) · Uniformity for bounded degree with one incompatible point and a common denominator.
+
 [Small lifts on fixed algebraic sets](rounds/053/Result.md) · [Cubic transversality](rounds/052/Result.md) · [Direct parameter check](rounds/148/Cubic.md)
 
 For CP-H07 see [algebraic contact](rounds/145/Contact.md), [real targets](rounds/146/Real.md) and [the connection identity](rounds/147/Half.md).
