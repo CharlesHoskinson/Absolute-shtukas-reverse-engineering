@@ -49,9 +49,9 @@ This is a new Frey triple. We use no identification of splitting lattices betwee
     Z₂ = 2 Z · h₂/rad(h₂),     N₂ = 7 rad(hr) rad(h₂),
     R_odd,1 = 7 rad(hr)/2,      log H₂ = 2X+O(1).
 
-Write A_i=4K(t_i)K(1−t_i)/π, comparable to X for both curves. By AHE5 and AHE34–35,
+Write A_i=4K(t_i)K(1−t_i)/π, comparable to X for both curves. The raw area is π A_i/H_i, where H₁=H. The square of the differential scaling factor is 2^(5/3) on the first curve and 4 on the second. Thus AHE5 and AHE34–35 give
 
-    exp(2h_F,1)=H/(4π A₁ 2^(5/3)),     exp(2h_F,2)=H₂/(16π A₂),
+    exp(2h_F,1)=H/(π A₁ 2^(5/3)),     exp(2h_F,2)=H₂/(4π A₂),
     exp(n̄) ≤ R_odd,1,                 s₁=log(X/Z)+O_K(1).
 
 Thus both claimed conductor ratios are O_K(X/q). For the second minimum the nearest point in the AHE14 progression gives S₂≤2A₂ N₂/H₂. In particular
